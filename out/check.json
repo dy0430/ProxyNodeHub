@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-11-29T04:28:33Z",
+  "generated_at": "2026-11-29T14:43:19Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 4381,
-  "working": 223,
-  "failed": 4158,
+  "total": 2952,
+  "working": 134,
+  "failed": 2818,
   "by_type": {
-    "vless": 71,
-    "vmess": 55,
-    "trojan": 2,
-    "ss": 87,
-    "hy2": 7,
+    "vless": 25,
+    "vmess": 47,
+    "trojan": 1,
+    "ss": 55,
+    "hy2": 5,
     "ssr": 1
   },
   "fastest": [
     {
       "name": "🇺🇸-25",
-      "delay_ms": 155,
+      "delay_ms": 143,
       "type": "vmess"
     },
     {
-      "name": "@ConfigV2RayNG-31",
-      "delay_ms": 167,
+      "name": "🇺🇸216592",
+      "delay_ms": 149,
       "type": "ss"
     },
     {
-      "name": "@VPsave-44",
-      "delay_ms": 173,
+      "name": "node-1270",
+      "delay_ms": 154,
+      "type": "vmess"
+    },
+    {
+      "name": "@Lent_Gc🇦🇪",
+      "delay_ms": 165,
       "type": "ss"
     },
     {
-      "name": "4Mohsen-3353",
-      "delay_ms": 186,
+      "name": "🇺🇸 SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080",
+      "delay_ms": 198,
       "type": "ssr"
     },
     {
-      "name": "node-1613",
-      "delay_ms": 199,
+      "name": "13382@proxy_online_net",
+      "delay_ms": 201,
       "type": "vmess"
     },
     {
-      "name": "🇺🇸-24",
-      "delay_ms": 203,
-      "type": "vmess"
-    },
-    {
-      "name": "@V2ray_confiig-17",
-      "delay_ms": 212,
-      "type": "vless"
-    },
-    {
-      "name": "IRAN_V2PING@",
-      "delay_ms": 215,
+      "name": "🇯🇵JP-168.138.205.100-0262",
+      "delay_ms": 207,
       "type": "ss"
     },
     {
-      "name": "🇺🇸-28",
-      "delay_ms": 220,
+      "name": "node-1265",
+      "delay_ms": 210,
       "type": "vmess"
     },
     {
-      "name": "@V2rayNPVTConfig-16",
-      "delay_ms": 226,
+      "name": "@VConfing-2",
+      "delay_ms": 216,
+      "type": "ss"
+    },
+    {
+      "name": "node-1306",
+      "delay_ms": 248,
       "type": "vmess"
     }
   ]
