@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-11-29T14:43:12.098881+00:00",
+  "generated_at": "2026-11-29T23:28:23.1197618+00:00",
   "repositories": [
     {
       "full_name": "MustafaBaqer/VestraNet-Nodes",
       "score": 78,
-      "total_nodes": 9304,
+      "total_nodes": 9182,
       "links": [
         {
           "name": "protocols/vless.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vless.txt",
           "type": "Base64",
-          "node_count": 1519
+          "node_count": 1689
         },
         {
           "name": "protocols/vmess.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vmess.txt",
           "type": "Base64",
-          "node_count": 5334
+          "node_count": 4843
         },
         {
           "name": "protocols/trojan.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/trojan.txt",
           "type": "Base64",
-          "node_count": 286
+          "node_count": 214
         },
         {
           "name": "subscriptions/mix-base64.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt",
           "type": "Base64",
-          "node_count": 9304
+          "node_count": 9016
         },
         {
           "name": "subscriptions/mix-normal.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt",
           "type": "Base64",
-          "node_count": 9304
+          "node_count": 9182
         }
       ]
     },
     {
-      "full_name": "Pawdroid/Free-servers",
-      "score": 28,
-      "total_nodes": 7,
+      "full_name": "Andrejewild/bypass-whitelist-vpn",
+      "score": 68,
+      "total_nodes": 17,
       "links": [
         {
-          "name": "sub",
-          "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
+          "name": "sub.txt",
+          "url": "https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt",
           "type": "Base64",
-          "node_count": 7
+          "node_count": 17
         }
       ]
     }
@@ -58,14 +58,14 @@
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/trojan.txt",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub"
+    "https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt"
   ],
   "failed_searches": 0,
   "failed_repositories": 0,
   "failed_downloads": 0,
   "yaml_skipped": 0,
-  "total_nodes": 25754,
-  "unique_nodes": 3053,
-  "clash_nodes": 2952,
-  "clash_skipped": 101
+  "total_nodes": 24961,
+  "unique_nodes": 5330,
+  "clash_nodes": 5172,
+  "clash_skipped": 158
 }

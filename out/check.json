@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-11-29T14:43:19Z",
+  "generated_at": "2026-11-29T23:28:30Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 2952,
-  "working": 134,
-  "failed": 2818,
+  "total": 5172,
+  "working": 310,
+  "failed": 4862,
   "by_type": {
-    "vless": 25,
-    "vmess": 47,
+    "vless": 78,
+    "vmess": 76,
     "trojan": 1,
-    "ss": 55,
-    "hy2": 5,
+    "ss": 145,
+    "hy2": 9,
     "ssr": 1
   },
   "fastest": [
     {
-      "name": "🇺🇸-25",
-      "delay_ms": 143,
+      "name": "🇺🇸-61",
+      "delay_ms": 131,
       "type": "vmess"
     },
     {
-      "name": "🇺🇸216592",
-      "delay_ms": 149,
+      "name": "🇺🇸US-198.98.53.130-0261",
+      "delay_ms": 163,
       "type": "ss"
     },
     {
-      "name": "node-1270",
-      "delay_ms": 154,
+      "name": "@FXxNET⚡️-27",
+      "delay_ms": 168,
+      "type": "ss"
+    },
+    {
+      "name": "@tootffarangi🍓-35",
+      "delay_ms": 168,
+      "type": "ss"
+    },
+    {
+      "name": "@i10VPN⁶",
+      "delay_ms": 170,
+      "type": "ss"
+    },
+    {
+      "name": "🇨🇦226574",
+      "delay_ms": 178,
+      "type": "ss"
+    },
+    {
+      "name": "🇨🇦232217",
+      "delay_ms": 189,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸US-🚀@VPNine1-10",
+      "delay_ms": 190,
+      "type": "ss"
+    },
+    {
+      "name": "🇨🇦-20",
+      "delay_ms": 209,
       "type": "vmess"
     },
     {
-      "name": "@Lent_Gc🇦🇪",
-      "delay_ms": 165,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸 SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080",
-      "delay_ms": 198,
-      "type": "ssr"
-    },
-    {
-      "name": "13382@proxy_online_net",
-      "delay_ms": 201,
-      "type": "vmess"
-    },
-    {
-      "name": "🇯🇵JP-168.138.205.100-0262",
-      "delay_ms": 207,
-      "type": "ss"
-    },
-    {
-      "name": "node-1265",
+      "name": "@V2ray_Alpha🍻",
       "delay_ms": 210,
-      "type": "vmess"
-    },
-    {
-      "name": "@VConfing-2",
-      "delay_ms": 216,
       "type": "ss"
-    },
-    {
-      "name": "node-1306",
-      "delay_ms": 248,
-      "type": "vmess"
     }
   ]
 }
