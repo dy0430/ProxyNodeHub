@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8991,
-    "LastAnalyzed": "2026-11-28T14:42:52.1727469+00:00",
-    "AnalysisCount": 36,
+    "TotalNodes": 9196,
+    "LastAnalyzed": "2026-11-29T04:28:23.3972032+00:00",
+    "AnalysisCount": 37,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 9,
-    "LastAnalyzed": "2026-11-28T14:42:51.9631658+00:00",
-    "AnalysisCount": 25,
+    "TotalNodes": 16,
+    "LastAnalyzed": "2026-11-29T04:28:23.3133617+00:00",
+    "AnalysisCount": 26,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -93,9 +93,9 @@
     "KnownSubPaths": [
       "sub.txt"
     ],
-    "TotalNodes": 20,
-    "LastAnalyzed": "2026-11-28T14:42:52.1639175+00:00",
-    "AnalysisCount": 19,
+    "TotalNodes": 19,
+    "LastAnalyzed": "2026-11-29T04:28:23.8613571+00:00",
+    "AnalysisCount": 20,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -103,8 +103,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-13T11:54:51.2892207+00:00",
-    "AnalysisCount": 1,
+    "LastAnalyzed": "2026-11-29T04:28:24.3099573+00:00",
+    "AnalysisCount": 2,
     "IsReliable": false
   },
   "free-proxy-nodes/free-nodes": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-11-27T15:47:09.5324509+00:00",
-    "AnalysisCount": 12,
+    "LastAnalyzed": "2026-11-29T04:28:24.3605425+00:00",
+    "AnalysisCount": 13,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -266,8 +266,8 @@
       "2025/8/clash.yaml"
     ],
     "TotalNodes": 169,
-    "LastAnalyzed": "2026-11-25T01:44:30.2665645+00:00",
-    "AnalysisCount": 2,
+    "LastAnalyzed": "2026-11-29T04:28:24.1156214+00:00",
+    "AnalysisCount": 3,
     "IsReliable": true
   },
   "nodesfree/nodesfree.github.io": {
@@ -284,8 +284,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-20T06:07:37.0249149+00:00",
-    "AnalysisCount": 2,
+    "LastAnalyzed": "2026-11-29T04:28:23.3133831+00:00",
+    "AnalysisCount": 3,
     "IsReliable": false
   },
   "nodesradar/nodesradar-tr": {
@@ -332,9 +332,9 @@
     "KnownSubPaths": [
       "config/mihomo.yaml"
     ],
-    "TotalNodes": 1,
-    "LastAnalyzed": "2026-11-15T03:40:54.4439018+00:00",
-    "AnalysisCount": 1,
+    "TotalNodes": 10,
+    "LastAnalyzed": "2026-11-29T04:28:23.2706061+00:00",
+    "AnalysisCount": 2,
     "IsReliable": true
   },
   "nodesradar/nodesradar-zh": {
@@ -351,8 +351,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-24T16:41:31.0111719+00:00",
-    "AnalysisCount": 3,
+    "LastAnalyzed": "2026-11-29T04:28:23.5905867+00:00",
+    "AnalysisCount": 4,
     "IsReliable": false
   },
   "Billow001/free-nodes-sub": {
@@ -392,17 +392,17 @@
   },
   "rtwo2/FastNodes": {
     "FullName": "rtwo2/FastNodes",
-    "Category": 0,
+    "Category": 1,
     "KnownSubPaths": [
       "sub/top.txt",
       "sub/top_ipv6.txt",
       "sub/verified.txt",
       "sub/ipv6_only.txt"
     ],
-    "TotalNodes": 7069,
-    "LastAnalyzed": "2026-11-24T16:41:31.2801798+00:00",
-    "AnalysisCount": 3,
-    "IsReliable": true
+    "TotalNodes": 1061,
+    "LastAnalyzed": "2026-11-28T14:42:52.6206434+00:00",
+    "AnalysisCount": 4,
+    "IsReliable": false
   },
   "liuarui/komari-plugin-kns": {
     "FullName": "liuarui/komari-plugin-kns",
