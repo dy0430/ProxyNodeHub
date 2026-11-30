@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 9235,
-    "LastAnalyzed": "2026-11-30T04:58:28.6259913+00:00",
-    "AnalysisCount": 40,
+    "TotalNodes": 9118,
+    "LastAnalyzed": "2026-11-30T17:43:21.4917289+00:00",
+    "AnalysisCount": 41,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 14,
-    "LastAnalyzed": "2026-11-30T04:58:28.5860755+00:00",
-    "AnalysisCount": 28,
+    "TotalNodes": 9,
+    "LastAnalyzed": "2026-11-30T17:43:20.9759679+00:00",
+    "AnalysisCount": 29,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -93,9 +93,9 @@
     "KnownSubPaths": [
       "sub.txt"
     ],
-    "TotalNodes": 16,
-    "LastAnalyzed": "2026-11-30T04:58:28.8297071+00:00",
-    "AnalysisCount": 22,
+    "TotalNodes": 18,
+    "LastAnalyzed": "2026-11-30T17:43:21.7347095+00:00",
+    "AnalysisCount": 23,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-11-30T04:58:28.7310726+00:00",
-    "AnalysisCount": 14,
+    "LastAnalyzed": "2026-11-30T17:43:22.0987374+00:00",
+    "AnalysisCount": 15,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -176,8 +176,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-29T23:28:21.2590948+00:00",
-    "AnalysisCount": 32,
+    "LastAnalyzed": "2026-11-30T17:43:22.3440275+00:00",
+    "AnalysisCount": 33,
     "IsReliable": false
   },
   "nodesradar/nodesradar-my": {
@@ -185,8 +185,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-29T23:28:21.2353405+00:00",
-    "AnalysisCount": 32,
+    "LastAnalyzed": "2026-11-30T17:43:22.6828842+00:00",
+    "AnalysisCount": 33,
     "IsReliable": false
   },
   "nodesradar/nodesradar-id": {
@@ -194,8 +194,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-29T23:28:21.6478191+00:00",
-    "AnalysisCount": 31,
+    "LastAnalyzed": "2026-11-30T17:43:22.71763+00:00",
+    "AnalysisCount": 32,
     "IsReliable": false
   },
   "nodesradar/nodesradar-vi": {
@@ -362,9 +362,9 @@
       "mobile_sub.txt",
       "FreeNodes001.yaml"
     ],
-    "TotalNodes": 79,
-    "LastAnalyzed": "2026-11-19T04:55:54.4412803+00:00",
-    "AnalysisCount": 1,
+    "TotalNodes": 39,
+    "LastAnalyzed": "2026-11-30T17:43:21.0203372+00:00",
+    "AnalysisCount": 2,
     "IsReliable": true
   },
   "jichangtuijian-vpn/JiChangTuiJian": {
@@ -570,5 +570,28 @@
     "LastAnalyzed": "2026-11-30T04:58:29.1495334+00:00",
     "AnalysisCount": 1,
     "IsReliable": false
+  },
+  "LalatinaHub/Mineral": {
+    "FullName": "LalatinaHub/Mineral",
+    "Category": 0,
+    "KnownSubPaths": [
+      "result/nodes"
+    ],
+    "TotalNodes": 18817,
+    "LastAnalyzed": "2026-11-30T04:58:29.7128486+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": true
+  },
+  "Au1rxx/free-vpn-subscriptions": {
+    "FullName": "Au1rxx/free-vpn-subscriptions",
+    "Category": 0,
+    "KnownSubPaths": [
+      "output/v2ray-base64.txt",
+      "output/clash.yaml"
+    ],
+    "TotalNodes": 1910,
+    "LastAnalyzed": "2026-11-30T17:43:20.9305807+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": true
   }
 }
