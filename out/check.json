@@ -1,68 +1,67 @@
 {
-  "generated_at": "2026-11-29T23:28:30Z",
+  "generated_at": "2026-11-30T04:58:39Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 5172,
-  "working": 310,
-  "failed": 4862,
+  "total": 9683,
+  "working": 610,
+  "failed": 9073,
   "by_type": {
-    "vless": 78,
-    "vmess": 76,
-    "trojan": 1,
-    "ss": 145,
-    "hy2": 9,
-    "ssr": 1
+    "ss": 371,
+    "trojan": 126,
+    "vless": 55,
+    "vmess": 55,
+    "hy2": 3
   },
   "fastest": [
     {
-      "name": "🇺🇸-61",
-      "delay_ms": 131,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸US-198.98.53.130-0261",
-      "delay_ms": 163,
+      "name": "🇺🇸US-107.151.182.253-0869",
+      "delay_ms": 463,
       "type": "ss"
     },
     {
-      "name": "@FXxNET⚡️-27",
-      "delay_ms": 168,
+      "name": "@Hope_Net-60",
+      "delay_ms": 492,
       "type": "ss"
     },
     {
-      "name": "@tootffarangi🍓-35",
-      "delay_ms": 168,
+      "name": "Channel id: @ShadowProxy66 🇺🇸-37",
+      "delay_ms": 596,
       "type": "ss"
     },
     {
-      "name": "@i10VPN⁶",
-      "delay_ms": 170,
+      "name": "Channel id: @ShadowProxy66 🇨🇦-3",
+      "delay_ms": 631,
       "type": "ss"
     },
     {
-      "name": "🇨🇦226574",
-      "delay_ms": 178,
+      "name": "filembad-36",
+      "delay_ms": 658,
       "type": "ss"
     },
     {
-      "name": "🇨🇦232217",
-      "delay_ms": 189,
+      "name": "Channel id: @ShadowProxy66 🇳🇱-28",
+      "delay_ms": 681,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-🚀@VPNine1-10",
-      "delay_ms": 190,
+      "name": "Channel id: @ShadowProxy66 🇳🇱-32",
+      "delay_ms": 684,
       "type": "ss"
     },
     {
-      "name": "🇨🇦-20",
-      "delay_ms": 209,
-      "type": "vmess"
+      "name": "Channel id: @ShadowProxy66 🇳🇱-11",
+      "delay_ms": 686,
+      "type": "ss"
     },
     {
-      "name": "@V2ray_Alpha🍻",
-      "delay_ms": 210,
+      "name": "@OutlineReleasedKey-17",
+      "delay_ms": 687,
+      "type": "ss"
+    },
+    {
+      "name": "filembad-29",
+      "delay_ms": 687,
       "type": "ss"
     }
   ]
