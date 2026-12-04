@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-03T14:05:37Z",
+  "generated_at": "2026-12-04T09:23:26Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3155,
-  "working": 402,
-  "failed": 2753,
+  "total": 3354,
+  "working": 543,
+  "failed": 2811,
   "by_type": {
-    "ss": 202,
-    "hy2": 57,
-    "vless": 54,
-    "vmess": 86,
-    "trojan": 3
+    "ss": 340,
+    "vless": 60,
+    "vmess": 103,
+    "trojan": 5,
+    "hy2": 35
   },
   "fastest": [
     {
-      "name": "🇺🇸[openproxylist.com]-3",
-      "delay_ms": 66,
-      "type": "ss"
+      "name": "node-242",
+      "delay_ms": 131,
+      "type": "vmess"
     },
     {
-      "name": "@meliproxyy-26",
-      "delay_ms": 108,
-      "type": "ss"
-    },
-    {
-      "name": "@i10VPN²",
+      "name": "🇺🇸US-173.244.56.9-0231",
       "delay_ms": 151,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959023489",
-      "delay_ms": 151,
+      "name": "shadowsocks-1827962976",
+      "delay_ms": 158,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959020487",
-      "delay_ms": 153,
+      "name": "🇺🇸US-95.215.201.18-0179",
+      "delay_ms": 158,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1827147505",
-      "delay_ms": 154,
+      "name": "🏳[www.v2nodes.com] ss- #8",
+      "delay_ms": 183,
       "type": "ss"
     },
     {
-      "name": "@Lent_Gc🇦🇪",
-      "delay_ms": 155,
+      "name": "🇺🇸_美国 (8)",
+      "delay_ms": 187,
       "type": "ss"
     },
     {
-      "name": "Tel-@ProxyMtAlpha🐩",
-      "delay_ms": 160,
+      "name": "shadowsocks-1827963043",
+      "delay_ms": 191,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1827147700",
-      "delay_ms": 165,
+      "name": "🇺🇸US-173.244.56.6-0233",
+      "delay_ms": 199,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2049963430",
-      "delay_ms": 165,
+      "name": "🇺🇸_美国 (10)",
+      "delay_ms": 207,
       "type": "ss"
+    },
+    {
+      "name": "🇺🇸-29",
+      "delay_ms": 214,
+      "type": "vmess"
     }
   ]
 }
