@@ -1,70 +1,68 @@
 {
-  "generated_at": "2026-12-04T20:02:57Z",
+  "generated_at": "2026-12-05T05:04:23Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3101,
-  "working": 436,
-  "failed": 2665,
+  "total": 2951,
+  "working": 191,
+  "failed": 2760,
   "by_type": {
-    "ss": 225,
-    "hy2": 39,
-    "trojan": 4,
-    "vless": 63,
-    "vmess": 103,
-    "tuic": 1,
-    "ssr": 1
+    "vmess": 84,
+    "vless": 35,
+    "trojan": 1,
+    "hy2": 2,
+    "ss": 69
   },
   "fastest": [
     {
-      "name": "hysteria2-1853341683",
-      "delay_ms": 261,
-      "type": "hy2"
-    },
-    {
-      "name": "hysteria2-1853488242",
-      "delay_ms": 261,
-      "type": "hy2"
-    },
-    {
-      "name": "hysteria2-2074641982",
-      "delay_ms": 271,
-      "type": "hy2"
-    },
-    {
-      "name": "@i10VPN⁴",
-      "delay_ms": 293,
-      "type": "ss"
-    },
-    {
-      "name": "hysteria2-2074642008",
-      "delay_ms": 294,
-      "type": "hy2"
-    },
-    {
-      "name": "🇨🇦-3",
-      "delay_ms": 297,
+      "name": "node-1264",
+      "delay_ms": 138,
       "type": "vmess"
     },
     {
-      "name": "shadowsocks-2077042400",
-      "delay_ms": 300,
+      "name": "🇨🇦CA-🚀@VPNine1",
+      "delay_ms": 144,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-138.197.89.234-0476",
-      "delay_ms": 301,
+      "name": "node-1269",
+      "delay_ms": 145,
+      "type": "vmess"
+    },
+    {
+      "name": "@Nexus_Panell-2",
+      "delay_ms": 146,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959047521",
-      "delay_ms": 303,
+      "name": "@ConfigV2RayNG-10",
+      "delay_ms": 149,
       "type": "ss"
     },
     {
-      "name": "Tel-@ProxyMtAlpha🐽",
-      "delay_ms": 306,
+      "name": "node-1266",
+      "delay_ms": 149,
+      "type": "vmess"
+    },
+    {
+      "name": "VLESS-70ms-003",
+      "delay_ms": 151,
+      "type": "vless"
+    },
+    {
+      "name": "node-1290",
+      "delay_ms": 153,
+      "type": "vmess"
+    },
+    {
+      "name": "🇺🇸US-198.98.53.130-0127",
+      "delay_ms": 157,
       "type": "ss"
+    },
+    {
+      "name": "node-1254",
+      "delay_ms": 158,
+      "type": "vmess"
     }
   ]
 }

@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8910,
-    "LastAnalyzed": "2026-12-04T20:02:47.9407399+00:00",
-    "AnalysisCount": 46,
+    "TotalNodes": 9031,
+    "LastAnalyzed": "2026-12-05T05:04:14.427092+00:00",
+    "AnalysisCount": 47,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -176,8 +176,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-02T09:42:53.4829807+00:00",
-    "AnalysisCount": 35,
+    "LastAnalyzed": "2026-12-05T05:04:14.1212938+00:00",
+    "AnalysisCount": 36,
     "IsReliable": false
   },
   "nodesradar/nodesradar-my": {
@@ -185,8 +185,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-02T09:42:53.5338093+00:00",
-    "AnalysisCount": 35,
+    "LastAnalyzed": "2026-12-05T05:04:14.9354342+00:00",
+    "AnalysisCount": 36,
     "IsReliable": false
   },
   "nodesradar/nodesradar-id": {
@@ -194,8 +194,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-02T09:42:54.1503975+00:00",
-    "AnalysisCount": 34,
+    "LastAnalyzed": "2026-12-05T05:04:14.8487907+00:00",
+    "AnalysisCount": 35,
     "IsReliable": false
   },
   "nodesradar/nodesradar-vi": {
@@ -203,8 +203,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-02T09:42:54.2975337+00:00",
-    "AnalysisCount": 33,
+    "LastAnalyzed": "2026-12-05T05:04:15.1712813+00:00",
+    "AnalysisCount": 34,
     "IsReliable": false
   },
   "nodesradar/nodesradar-ar": {
@@ -212,8 +212,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-29T23:28:22.1610979+00:00",
-    "AnalysisCount": 25,
+    "LastAnalyzed": "2026-12-05T05:04:15.4923101+00:00",
+    "AnalysisCount": 26,
     "IsReliable": false
   },
   "nodesradar/nodesradar-ur": {
@@ -221,8 +221,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-01T08:03:47.7529031+00:00",
-    "AnalysisCount": 27,
+    "LastAnalyzed": "2026-12-05T05:04:15.3729671+00:00",
+    "AnalysisCount": 28,
     "IsReliable": false
   },
   "zhangdunlong/free-v2ray-nodes": {
@@ -275,8 +275,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-29T04:28:24.2665908+00:00",
-    "AnalysisCount": 4,
+    "LastAnalyzed": "2026-12-05T05:04:14.1213003+00:00",
+    "AnalysisCount": 5,
     "IsReliable": false
   },
   "TG-NAV/nodeshare": {
@@ -293,8 +293,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-29T23:28:22.2663603+00:00",
-    "AnalysisCount": 20,
+    "LastAnalyzed": "2026-12-05T05:04:15.5196602+00:00",
+    "AnalysisCount": 21,
     "IsReliable": false
   },
   "nodesradar/nodesradar-fa": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 338,
-    "LastAnalyzed": "2026-12-01T08:03:46.7385853+00:00",
-    "AnalysisCount": 3,
+    "TotalNodes": 208,
+    "LastAnalyzed": "2026-12-05T05:04:14.1704266+00:00",
+    "AnalysisCount": 4,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
