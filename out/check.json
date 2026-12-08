@@ -1,68 +1,70 @@
 {
-  "generated_at": "2026-12-08T05:54:17Z",
+  "generated_at": "2026-12-08T17:25:22Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3067,
-  "working": 355,
-  "failed": 2712,
+  "total": 2651,
+  "working": 186,
+  "failed": 2465,
   "by_type": {
-    "hy2": 34,
-    "ss": 182,
-    "vless": 39,
-    "vmess": 97,
-    "trojan": 3
+    "vless": 40,
+    "vmess": 37,
+    "trojan": 2,
+    "ss": 96,
+    "hy2": 9,
+    "tuic": 1,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "shadowsocks-1827963676",
-      "delay_ms": 247,
+      "name": "4Mohsen-3283",
+      "delay_ms": 76,
+      "type": "ssr"
+    },
+    {
+      "name": "node-1061",
+      "delay_ms": 108,
+      "type": "vmess"
+    },
+    {
+      "name": "node-985",
+      "delay_ms": 122,
+      "type": "vmess"
+    },
+    {
+      "name": "node-994",
+      "delay_ms": 143,
+      "type": "vmess"
+    },
+    {
+      "name": "13343@proxy_online_net",
+      "delay_ms": 149,
+      "type": "vmess"
+    },
+    {
+      "name": "برای-4",
+      "delay_ms": 150,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1827969041",
-      "delay_ms": 247,
+      "name": "@i10VPN⁴-2",
+      "delay_ms": 152,
       "type": "ss"
     },
     {
-      "name": "hysteria2-2001073951",
-      "delay_ms": 249,
-      "type": "hy2"
-    },
-    {
-      "name": "hysteria2-2074642000",
-      "delay_ms": 249,
-      "type": "hy2"
-    },
-    {
-      "name": "hysteria2-2089595085",
-      "delay_ms": 250,
-      "type": "hy2"
-    },
-    {
-      "name": "shadowsocks-1959021485",
-      "delay_ms": 250,
+      "name": "Tel-@ProxyMtAlpha🐺5",
+      "delay_ms": 152,
       "type": "ss"
     },
     {
-      "name": "hysteria2-1828371368",
-      "delay_ms": 257,
-      "type": "hy2"
+      "name": "🇺🇸-27",
+      "delay_ms": 154,
+      "type": "vmess"
     },
     {
-      "name": "shadowsocks-1958949299",
-      "delay_ms": 260,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1828227588",
-      "delay_ms": 267,
-      "type": "ss"
-    },
-    {
-      "name": "hysteria2-1853331609",
-      "delay_ms": 268,
-      "type": "hy2"
+      "name": "🇺🇸-33",
+      "delay_ms": 155,
+      "type": "vmess"
     }
   ]
 }
