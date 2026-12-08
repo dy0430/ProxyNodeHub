@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 9295,
-    "LastAnalyzed": "2026-12-07T17:49:58.7671899+00:00",
-    "AnalysisCount": 53,
+    "TotalNodes": 9193,
+    "LastAnalyzed": "2026-12-08T05:54:08.1127875+00:00",
+    "AnalysisCount": 54,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 9,
-    "LastAnalyzed": "2026-12-07T17:49:59.4273605+00:00",
-    "AnalysisCount": 39,
+    "TotalNodes": 10,
+    "LastAnalyzed": "2026-12-08T05:54:07.913806+00:00",
+    "AnalysisCount": 40,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -94,8 +94,8 @@
       "sub.txt"
     ],
     "TotalNodes": 19,
-    "LastAnalyzed": "2026-12-07T17:49:59.4449318+00:00",
-    "AnalysisCount": 34,
+    "LastAnalyzed": "2026-12-08T05:54:08.0196003+00:00",
+    "AnalysisCount": 35,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -176,8 +176,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-07T17:49:59.5414637+00:00",
-    "AnalysisCount": 39,
+    "LastAnalyzed": "2026-12-08T05:54:08.42107+00:00",
+    "AnalysisCount": 40,
     "IsReliable": false
   },
   "nodesradar/nodesradar-my": {
@@ -185,8 +185,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-07T17:49:59.8011129+00:00",
-    "AnalysisCount": 39,
+    "LastAnalyzed": "2026-12-08T05:54:08.4556632+00:00",
+    "AnalysisCount": 40,
     "IsReliable": false
   },
   "nodesradar/nodesradar-id": {
@@ -194,8 +194,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-06T23:43:51.9781248+00:00",
-    "AnalysisCount": 37,
+    "LastAnalyzed": "2026-12-08T05:54:09.0946887+00:00",
+    "AnalysisCount": 39,
     "IsReliable": false
   },
   "nodesradar/nodesradar-vi": {
@@ -203,8 +203,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-06T23:43:52.1864427+00:00",
-    "AnalysisCount": 36,
+    "LastAnalyzed": "2026-12-08T05:54:09.108991+00:00",
+    "AnalysisCount": 37,
     "IsReliable": false
   },
   "nodesradar/nodesradar-ar": {
@@ -221,8 +221,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-05T05:04:15.3729671+00:00",
-    "AnalysisCount": 28,
+    "LastAnalyzed": "2026-12-08T05:54:09.201656+00:00",
+    "AnalysisCount": 29,
     "IsReliable": false
   },
   "zhangdunlong/free-v2ray-nodes": {
@@ -589,9 +589,9 @@
       "output/v2ray-base64.txt",
       "output/clash.yaml"
     ],
-    "TotalNodes": 1759,
-    "LastAnalyzed": "2026-12-07T17:49:58.7818592+00:00",
-    "AnalysisCount": 12,
+    "TotalNodes": 1687,
+    "LastAnalyzed": "2026-12-08T05:54:08.0968292+00:00",
+    "AnalysisCount": 13,
     "IsReliable": true
   },
   "chenzhihan1751-cyber/node-sub-zixf": {
