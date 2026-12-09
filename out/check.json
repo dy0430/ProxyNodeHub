@@ -1,67 +1,67 @@
 {
-  "generated_at": "2026-12-09T03:01:06Z",
+  "generated_at": "2026-12-09T19:38:23Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 4834,
-  "working": 572,
-  "failed": 4262,
+  "total": 4021,
+  "working": 509,
+  "failed": 3512,
   "by_type": {
-    "ss": 327,
-    "vmess": 91,
-    "vless": 72,
-    "trojan": 43,
-    "hy2": 39
+    "vmess": 138,
+    "vless": 55,
+    "trojan": 8,
+    "ss": 272,
+    "hy2": 36
   },
   "fastest": [
     {
-      "name": "shadowsocks-1828227588",
-      "delay_ms": 171,
+      "name": "shadowsocks-1959049522",
+      "delay_ms": 231,
       "type": "ss"
     },
     {
-      "name": "🇺🇸_美国 (11)",
-      "delay_ms": 204,
+      "name": "shadowsocks-1959021490",
+      "delay_ms": 246,
       "type": "ss"
     },
     {
-      "name": "UN - UN428 - udptoos.com",
-      "delay_ms": 212,
+      "name": "shadowsocks-1953255566",
+      "delay_ms": 265,
       "type": "ss"
     },
     {
-      "name": "UN - UN412 - udptoos.com",
-      "delay_ms": 213,
-      "type": "ss"
-    },
-    {
-      "name": "UN - UN423 - udptoos.com",
-      "delay_ms": 214,
-      "type": "ss"
-    },
-    {
-      "name": "UN - UN425 - udptoos.com",
-      "delay_ms": 216,
-      "type": "ss"
-    },
-    {
-      "name": "UN - UN422 - udptoos.com",
-      "delay_ms": 235,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1827962976",
-      "delay_ms": 254,
-      "type": "ss"
-    },
-    {
-      "name": "node-738",
-      "delay_ms": 359,
+      "name": "🇺🇸-23",
+      "delay_ms": 267,
       "type": "vmess"
     },
     {
-      "name": "UN - UN419 - udptoos.com",
-      "delay_ms": 372,
+      "name": "shadowsocks-2049963432",
+      "delay_ms": 271,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1875022941",
+      "delay_ms": 277,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2072360305",
+      "delay_ms": 279,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1959069405",
+      "delay_ms": 286,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1959023489",
+      "delay_ms": 287,
+      "type": "ss"
+    },
+    {
+      "name": "13088@proxy_online_net",
+      "delay_ms": 291,
       "type": "ss"
     }
   ]
