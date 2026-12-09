@@ -1,70 +1,68 @@
 {
-  "generated_at": "2026-12-08T17:25:22Z",
+  "generated_at": "2026-12-09T03:01:06Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 2651,
-  "working": 186,
-  "failed": 2465,
+  "total": 4834,
+  "working": 572,
+  "failed": 4262,
   "by_type": {
-    "vless": 40,
-    "vmess": 37,
-    "trojan": 2,
-    "ss": 96,
-    "hy2": 9,
-    "tuic": 1,
-    "ssr": 1
+    "ss": 327,
+    "vmess": 91,
+    "vless": 72,
+    "trojan": 43,
+    "hy2": 39
   },
   "fastest": [
     {
-      "name": "4Mohsen-3283",
-      "delay_ms": 76,
-      "type": "ssr"
-    },
-    {
-      "name": "node-1061",
-      "delay_ms": 108,
-      "type": "vmess"
-    },
-    {
-      "name": "node-985",
-      "delay_ms": 122,
-      "type": "vmess"
-    },
-    {
-      "name": "node-994",
-      "delay_ms": 143,
-      "type": "vmess"
-    },
-    {
-      "name": "13343@proxy_online_net",
-      "delay_ms": 149,
-      "type": "vmess"
-    },
-    {
-      "name": "برای-4",
-      "delay_ms": 150,
+      "name": "shadowsocks-1828227588",
+      "delay_ms": 171,
       "type": "ss"
     },
     {
-      "name": "@i10VPN⁴-2",
-      "delay_ms": 152,
+      "name": "🇺🇸_美国 (11)",
+      "delay_ms": 204,
       "type": "ss"
     },
     {
-      "name": "Tel-@ProxyMtAlpha🐺5",
-      "delay_ms": 152,
+      "name": "UN - UN428 - udptoos.com",
+      "delay_ms": 212,
       "type": "ss"
     },
     {
-      "name": "🇺🇸-27",
-      "delay_ms": 154,
+      "name": "UN - UN412 - udptoos.com",
+      "delay_ms": 213,
+      "type": "ss"
+    },
+    {
+      "name": "UN - UN423 - udptoos.com",
+      "delay_ms": 214,
+      "type": "ss"
+    },
+    {
+      "name": "UN - UN425 - udptoos.com",
+      "delay_ms": 216,
+      "type": "ss"
+    },
+    {
+      "name": "UN - UN422 - udptoos.com",
+      "delay_ms": 235,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1827962976",
+      "delay_ms": 254,
+      "type": "ss"
+    },
+    {
+      "name": "node-738",
+      "delay_ms": 359,
       "type": "vmess"
     },
     {
-      "name": "🇺🇸-33",
-      "delay_ms": 155,
-      "type": "vmess"
+      "name": "UN - UN419 - udptoos.com",
+      "delay_ms": 372,
+      "type": "ss"
     }
   ]
 }
