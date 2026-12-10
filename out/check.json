@@ -1,67 +1,68 @@
 {
-  "generated_at": "2026-12-09T19:38:23Z",
+  "generated_at": "2026-12-10T11:57:53Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 4021,
-  "working": 509,
-  "failed": 3512,
+  "total": 3498,
+  "working": 480,
+  "failed": 3018,
   "by_type": {
-    "vmess": 138,
-    "vless": 55,
-    "trojan": 8,
-    "ss": 272,
-    "hy2": 36
+    "vmess": 133,
+    "trojan": 15,
+    "vless": 41,
+    "hy2": 44,
+    "ss": 246,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "shadowsocks-1959049522",
-      "delay_ms": 231,
+      "name": "shadowsocks-1828227588",
+      "delay_ms": 166,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1827963904",
+      "delay_ms": 172,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1959019486",
+      "delay_ms": 183,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1827146375",
+      "delay_ms": 202,
+      "type": "ss"
+    },
+    {
+      "name": "@i10VPN⁹",
+      "delay_ms": 208,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1827147377",
+      "delay_ms": 212,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1959047522",
+      "delay_ms": 213,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1959023479",
+      "delay_ms": 216,
       "type": "ss"
     },
     {
       "name": "shadowsocks-1959021490",
-      "delay_ms": 246,
+      "delay_ms": 239,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1953255566",
-      "delay_ms": 265,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸-23",
-      "delay_ms": 267,
-      "type": "vmess"
-    },
-    {
-      "name": "shadowsocks-2049963432",
-      "delay_ms": 271,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1875022941",
-      "delay_ms": 277,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2072360305",
-      "delay_ms": 279,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1959069405",
-      "delay_ms": 286,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1959023489",
-      "delay_ms": 287,
-      "type": "ss"
-    },
-    {
-      "name": "13088@proxy_online_net",
-      "delay_ms": 291,
+      "name": "shadowsocks-1875129451",
+      "delay_ms": 240,
       "type": "ss"
     }
   ]
