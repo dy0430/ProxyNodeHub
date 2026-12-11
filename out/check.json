@@ -1,68 +1,67 @@
 {
-  "generated_at": "2026-12-11T05:09:17Z",
+  "generated_at": "2026-12-11T22:38:14Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 2660,
-  "working": 146,
-  "failed": 2514,
+  "total": 3504,
+  "working": 244,
+  "failed": 3260,
   "by_type": {
-    "vless": 31,
-    "vmess": 55,
-    "trojan": 3,
-    "ss": 51,
-    "hy2": 6
+    "vmess": 86,
+    "vless": 29,
+    "trojan": 6,
+    "ss": 123
   },
   "fastest": [
     {
-      "name": "@V2rayNPVTConfig-12",
-      "delay_ms": 140,
-      "type": "vmess"
+      "name": "⚡-8",
+      "delay_ms": 96,
+      "type": "ss"
     },
     {
-      "name": "🇺🇸-33",
-      "delay_ms": 142,
-      "type": "vmess"
+      "name": "❓Other_1|204KB/s|M003-260806 [dc743abcfca8]",
+      "delay_ms": 119,
+      "type": "ss"
     },
     {
-      "name": "🇺🇸-25",
-      "delay_ms": 145,
-      "type": "vmess"
+      "name": "🇺🇸US_14|176KB/s|M003-260806 [732763366ef3]",
+      "delay_ms": 137,
+      "type": "ss"
     },
     {
-      "name": "🇺🇸-29",
+      "name": "🇺🇸US_18|187KB/s|M003-260806 [7bafd4133575]",
+      "delay_ms": 143,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸US-138.197.89.234-0242",
       "delay_ms": 149,
-      "type": "vmess"
-    },
-    {
-      "name": "node-1137",
-      "delay_ms": 158,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸-35",
-      "delay_ms": 159,
-      "type": "vmess"
-    },
-    {
-      "name": "node-1129",
-      "delay_ms": 168,
-      "type": "vmess"
-    },
-    {
-      "name": "@V2ray_Alpha🐂",
-      "delay_ms": 171,
       "type": "ss"
     },
     {
-      "name": "🇨🇦",
-      "delay_ms": 171,
+      "name": "node-657",
+      "delay_ms": 154,
       "type": "vmess"
     },
     {
-      "name": "🇨🇦230521",
-      "delay_ms": 171,
+      "name": "Tel-@ProxyMtAlpha🐩",
+      "delay_ms": 155,
       "type": "ss"
+    },
+    {
+      "name": "🇺🇸US_5|215KB/s|M003-260806 [7c505264f53f]",
+      "delay_ms": 162,
+      "type": "ss"
+    },
+    {
+      "name": "💟37@oneclickvpnkeys",
+      "delay_ms": 166,
+      "type": "ss"
+    },
+    {
+      "name": "VMESS-579ms-049",
+      "delay_ms": 175,
+      "type": "vmess"
     }
   ]
 }

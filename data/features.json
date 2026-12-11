@@ -10,8 +10,8 @@
       "nodes/merged.txt"
     ],
     "TotalNodes": 1589,
-    "LastAnalyzed": "2026-12-09T19:38:13.4517198+00:00",
-    "AnalysisCount": 5,
+    "LastAnalyzed": "2026-12-11T22:38:05.2299202+00:00",
+    "AnalysisCount": 6,
     "IsReliable": true
   },
   "MustafaBaqer/VestraNet-Nodes": {
@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8962,
-    "LastAnalyzed": "2026-12-11T05:09:07.8514667+00:00",
-    "AnalysisCount": 59,
+    "TotalNodes": 9093,
+    "LastAnalyzed": "2026-12-11T22:38:04.1536996+00:00",
+    "AnalysisCount": 60,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 8,
-    "LastAnalyzed": "2026-12-11T05:09:07.6672549+00:00",
-    "AnalysisCount": 45,
+    "TotalNodes": 7,
+    "LastAnalyzed": "2026-12-11T22:38:04.0019451+00:00",
+    "AnalysisCount": 46,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -72,8 +72,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-10T11:57:43.7506226+00:00",
-    "AnalysisCount": 3,
+    "LastAnalyzed": "2026-12-11T22:38:04.1489387+00:00",
+    "AnalysisCount": 4,
     "IsReliable": false
   },
   "zhuhaiuk/free-nodes": {
@@ -82,9 +82,9 @@
     "KnownSubPaths": [
       "nodes.txt"
     ],
-    "TotalNodes": 7,
-    "LastAnalyzed": "2026-12-09T03:00:54.2794858+00:00",
-    "AnalysisCount": 10,
+    "TotalNodes": 6,
+    "LastAnalyzed": "2026-12-11T22:38:04.9399192+00:00",
+    "AnalysisCount": 11,
     "IsReliable": true
   },
   "Andrejewild/bypass-whitelist-vpn": {
@@ -93,9 +93,9 @@
     "KnownSubPaths": [
       "sub.txt"
     ],
-    "TotalNodes": 19,
-    "LastAnalyzed": "2026-12-09T19:38:12.5048366+00:00",
-    "AnalysisCount": 37,
+    "TotalNodes": 20,
+    "LastAnalyzed": "2026-12-11T22:38:04.6198299+00:00",
+    "AnalysisCount": 38,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-10T11:57:43.6543675+00:00",
-    "AnalysisCount": 26,
+    "LastAnalyzed": "2026-12-11T22:38:04.8641588+00:00",
+    "AnalysisCount": 27,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -386,8 +386,8 @@
       "9PB"
     ],
     "TotalNodes": 318,
-    "LastAnalyzed": "2026-12-09T19:38:13.436357+00:00",
-    "AnalysisCount": 9,
+    "LastAnalyzed": "2026-12-11T22:38:05.3254977+00:00",
+    "AnalysisCount": 10,
     "IsReliable": true
   },
   "rtwo2/FastNodes": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 360,
-    "LastAnalyzed": "2026-12-10T11:57:42.8980559+00:00",
-    "AnalysisCount": 12,
+    "TotalNodes": 287,
+    "LastAnalyzed": "2026-12-11T22:38:04.2309239+00:00",
+    "AnalysisCount": 13,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -668,6 +668,15 @@
     "KnownSubPaths": [],
     "TotalNodes": 244,
     "LastAnalyzed": "2026-12-09T03:00:55.1301839+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": false
+  },
+  "s2vzbh5s2t-crypto/hakimi": {
+    "FullName": "s2vzbh5s2t-crypto/hakimi",
+    "Category": 0,
+    "KnownSubPaths": [],
+    "TotalNodes": 0,
+    "LastAnalyzed": "2026-12-11T22:38:04.9899441+00:00",
     "AnalysisCount": 1,
     "IsReliable": false
   }
