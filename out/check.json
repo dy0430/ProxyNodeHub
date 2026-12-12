@@ -1,67 +1,69 @@
 {
-  "generated_at": "2026-12-11T22:38:14Z",
+  "generated_at": "2026-12-12T12:53:15Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3504,
-  "working": 244,
-  "failed": 3260,
+  "total": 3342,
+  "working": 433,
+  "failed": 2909,
   "by_type": {
-    "vmess": 86,
-    "vless": 29,
+    "hy2": 37,
+    "ss": 220,
+    "vless": 44,
+    "vmess": 125,
     "trojan": 6,
-    "ss": 123
+    "tuic": 1
   },
   "fastest": [
     {
-      "name": "⚡-8",
-      "delay_ms": 96,
+      "name": "shadowsocks-1958949310",
+      "delay_ms": 172,
       "type": "ss"
     },
     {
-      "name": "❓Other_1|204KB/s|M003-260806 [dc743abcfca8]",
-      "delay_ms": 119,
+      "name": "shadowsocks-1959069397",
+      "delay_ms": 173,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_14|176KB/s|M003-260806 [732763366ef3]",
-      "delay_ms": 137,
+      "name": "shadowsocks-1959023489",
+      "delay_ms": 184,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_18|187KB/s|M003-260806 [7bafd4133575]",
-      "delay_ms": 143,
+      "name": "hysteria2-2149502289",
+      "delay_ms": 185,
+      "type": "hy2"
+    },
+    {
+      "name": "shadowsocks-2059002724",
+      "delay_ms": 193,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-138.197.89.234-0242",
-      "delay_ms": 149,
+      "name": "shadowsocks-1875023016",
+      "delay_ms": 204,
       "type": "ss"
     },
     {
-      "name": "node-657",
-      "delay_ms": 154,
+      "name": "node-94",
+      "delay_ms": 205,
       "type": "vmess"
     },
     {
-      "name": "Tel-@ProxyMtAlpha🐩",
-      "delay_ms": 155,
+      "name": "shadowsocks-1959021490",
+      "delay_ms": 205,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_5|215KB/s|M003-260806 [7c505264f53f]",
-      "delay_ms": 162,
+      "name": "shadowsocks-1959049522",
+      "delay_ms": 205,
       "type": "ss"
     },
     {
-      "name": "💟37@oneclickvpnkeys",
-      "delay_ms": 166,
+      "name": "shadowsocks-1959049526",
+      "delay_ms": 205,
       "type": "ss"
-    },
-    {
-      "name": "VMESS-579ms-049",
-      "delay_ms": 175,
-      "type": "vmess"
     }
   ]
 }
