@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8903,
-    "LastAnalyzed": "2026-12-12T12:53:04.097315+00:00",
-    "AnalysisCount": 61,
+    "TotalNodes": 8771,
+    "LastAnalyzed": "2026-12-13T07:11:42.9071232+00:00",
+    "AnalysisCount": 62,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 5,
-    "LastAnalyzed": "2026-12-12T12:53:04.7807932+00:00",
-    "AnalysisCount": 47,
+    "TotalNodes": 13,
+    "LastAnalyzed": "2026-12-13T07:11:42.7145273+00:00",
+    "AnalysisCount": 48,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -130,8 +130,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-12T12:53:05.0554812+00:00",
-    "AnalysisCount": 8,
+    "LastAnalyzed": "2026-12-13T07:11:43.5937193+00:00",
+    "AnalysisCount": 9,
     "IsReliable": false
   },
   "v2raydog-node/free-nodes": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-12T12:53:04.7522975+00:00",
-    "AnalysisCount": 28,
+    "LastAnalyzed": "2026-12-13T07:11:44.4744798+00:00",
+    "AnalysisCount": 29,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -504,8 +504,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-11-21T22:34:04.5469854+00:00",
-    "AnalysisCount": 1,
+    "LastAnalyzed": "2026-12-13T07:11:42.7677937+00:00",
+    "AnalysisCount": 2,
     "IsReliable": false
   },
   "ANT1VEN0M/BunkerVPN": {
@@ -589,9 +589,9 @@
       "output/v2ray-base64.txt",
       "output/clash.yaml"
     ],
-    "TotalNodes": 1712,
-    "LastAnalyzed": "2026-12-12T12:53:04.0369426+00:00",
-    "AnalysisCount": 17,
+    "TotalNodes": 1666,
+    "LastAnalyzed": "2026-12-13T07:11:43.3019106+00:00",
+    "AnalysisCount": 18,
     "IsReliable": true
   },
   "chenzhihan1751-cyber/node-sub-zixf": {
@@ -666,9 +666,9 @@
     "FullName": "jichangx/free-nodes",
     "Category": 1,
     "KnownSubPaths": [],
-    "TotalNodes": 244,
-    "LastAnalyzed": "2026-12-09T03:00:55.1301839+00:00",
-    "AnalysisCount": 1,
+    "TotalNodes": 153,
+    "LastAnalyzed": "2026-12-13T07:11:42.734855+00:00",
+    "AnalysisCount": 2,
     "IsReliable": false
   },
   "s2vzbh5s2t-crypto/hakimi": {
@@ -679,5 +679,38 @@
     "LastAnalyzed": "2026-12-11T22:38:04.9899441+00:00",
     "AnalysisCount": 1,
     "IsReliable": false
+  },
+  "idtheo/V2Ray-CleanIPs-Servers": {
+    "FullName": "idtheo/V2Ray-CleanIPs-Servers",
+    "Category": 0,
+    "KnownSubPaths": [
+      "star.txt"
+    ],
+    "TotalNodes": 41,
+    "LastAnalyzed": "2026-12-13T07:11:43.9497787+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": true
+  },
+  "shifeiquan520/shifeiquan3": {
+    "FullName": "shifeiquan520/shifeiquan3",
+    "Category": 0,
+    "KnownSubPaths": [
+      "output/clash.yaml"
+    ],
+    "TotalNodes": 200,
+    "LastAnalyzed": "2026-12-13T07:11:43.9232853+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": true
+  },
+  "thejohnbernard/danhiil": {
+    "FullName": "thejohnbernard/danhiil",
+    "Category": 0,
+    "KnownSubPaths": [
+      "output/danhiil-clash.yaml"
+    ],
+    "TotalNodes": 17,
+    "LastAnalyzed": "2026-12-13T07:11:44.1510464+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": true
   }
 }

@@ -1,69 +1,70 @@
 {
-  "generated_at": "2026-12-12T12:53:15Z",
+  "generated_at": "2026-12-13T07:11:53Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3342,
-  "working": 433,
-  "failed": 2909,
+  "total": 3388,
+  "working": 482,
+  "failed": 2906,
   "by_type": {
-    "hy2": 37,
-    "ss": 220,
-    "vless": 44,
-    "vmess": 125,
-    "trojan": 6,
-    "tuic": 1
+    "trojan": 15,
+    "vless": 75,
+    "vmess": 124,
+    "hy2": 41,
+    "ss": 224,
+    "tuic": 2,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "shadowsocks-1958949310",
-      "delay_ms": 172,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1959069397",
-      "delay_ms": 173,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1959023489",
-      "delay_ms": 184,
-      "type": "ss"
-    },
-    {
-      "name": "hysteria2-2149502289",
-      "delay_ms": 185,
-      "type": "hy2"
-    },
-    {
-      "name": "shadowsocks-2059002724",
-      "delay_ms": 193,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1875023016",
-      "delay_ms": 204,
-      "type": "ss"
-    },
-    {
-      "name": "node-94",
-      "delay_ms": 205,
+      "name": "🇺🇸-34",
+      "delay_ms": 108,
       "type": "vmess"
     },
     {
-      "name": "shadowsocks-1959021490",
-      "delay_ms": 205,
+      "name": "🇺🇸-21",
+      "delay_ms": 122,
+      "type": "vmess"
+    },
+    {
+      "name": "🇺🇸-31",
+      "delay_ms": 146,
+      "type": "vmess"
+    },
+    {
+      "name": "🇺🇸-28",
+      "delay_ms": 156,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-1827146718",
+      "delay_ms": 162,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959049522",
-      "delay_ms": 205,
-      "type": "ss"
+      "name": "🇺🇸-29",
+      "delay_ms": 168,
+      "type": "vmess"
     },
     {
-      "name": "shadowsocks-1959049526",
-      "delay_ms": 205,
-      "type": "ss"
+      "name": "🇺🇸-20",
+      "delay_ms": 173,
+      "type": "vmess"
+    },
+    {
+      "name": "@VPsave-38",
+      "delay_ms": 183,
+      "type": "vmess"
+    },
+    {
+      "name": "@VPsave-40",
+      "delay_ms": 183,
+      "type": "vmess"
+    },
+    {
+      "name": "@V2rayNPVTConfig-25",
+      "delay_ms": 184,
+      "type": "vmess"
     }
   ]
 }
