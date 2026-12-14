@@ -1,169 +1,78 @@
 {
-  "generated_at": "2026-12-14T02:52:30.9802335+00:00",
+  "generated_at": "2026-12-14T23:50:09.7869778+00:00",
   "repositories": [
-    {
-      "full_name": "Vanic24/VPN",
-      "score": 94,
-      "total_nodes": 318,
-      "links": [
-        {
-          "name": "MIX",
-          "url": "https://raw.githubusercontent.com/Vanic24/VPN/main/MIX",
-          "type": "Base64",
-          "node_count": 47
-        },
-        {
-          "name": "Sub3",
-          "url": "https://raw.githubusercontent.com/Vanic24/VPN/main/Sub3",
-          "type": "Base64",
-          "node_count": 28
-        },
-        {
-          "name": "8EB",
-          "url": "https://raw.githubusercontent.com/Vanic24/VPN/main/8EB",
-          "type": "Base64",
-          "node_count": 2
-        },
-        {
-          "name": "9PB",
-          "url": "https://raw.githubusercontent.com/Vanic24/VPN/main/9PB",
-          "type": "Base64",
-          "node_count": 318
-        }
-      ]
-    },
-    {
-      "full_name": "vincent20240707/free-v2ray-nodes",
-      "score": 92,
-      "total_nodes": 50,
-      "links": [
-        {
-          "name": "nodes.txt",
-          "url": "https://raw.githubusercontent.com/vincent20240707/free-v2ray-nodes/main/nodes.txt",
-          "type": "Base64",
-          "node_count": 50
-        }
-      ]
-    },
     {
       "full_name": "Au1rxx/free-vpn-subscriptions",
       "score": 85,
-      "total_nodes": 1649,
+      "total_nodes": 1684,
       "links": [
         {
           "name": "output/v2ray-base64.txt",
           "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
           "type": "Base64",
-          "node_count": 1649
+          "node_count": 1684
         },
         {
           "name": "output/clash.yaml",
           "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
           "type": "Clash",
-          "node_count": 1649
-        }
-      ]
-    },
-    {
-      "full_name": "tglaoshiji/nodeshare",
-      "score": 85,
-      "total_nodes": 169,
-      "links": [
-        {
-          "name": "2026/v2ray.txt",
-          "url": "https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/2026/v2ray.txt",
-          "type": "Base64",
-          "node_count": 21
-        },
-        {
-          "name": "2025/7/v2ray.txt",
-          "url": "https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/2025/7/v2ray.txt",
-          "type": "Base64",
-          "node_count": 169
-        },
-        {
-          "name": "2025/8/clash.yaml",
-          "url": "https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/2025/8/clash.yaml",
-          "type": "Clash",
-          "node_count": 169
+          "node_count": 1684
         }
       ]
     },
     {
       "full_name": "MustafaBaqer/VestraNet-Nodes",
       "score": 78,
-      "total_nodes": 8631,
+      "total_nodes": 8851,
       "links": [
         {
           "name": "protocols/vmess.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vmess.txt",
           "type": "Base64",
-          "node_count": 4503
+          "node_count": 5195
         },
         {
           "name": "protocols/trojan.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/trojan.txt",
           "type": "Base64",
-          "node_count": 125
+          "node_count": 148
         },
         {
           "name": "subscriptions/mix-base64.txt",
           "url": "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt",
           "type": "Base64",
-          "node_count": 8631
-        }
-      ]
-    },
-    {
-      "full_name": "Andrejewild/bypass-whitelist-vpn",
-      "score": 73,
-      "total_nodes": 20,
-      "links": [
-        {
-          "name": "sub.txt",
-          "url": "https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt",
-          "type": "Base64",
-          "node_count": 20
+          "node_count": 8851
         }
       ]
     },
     {
       "full_name": "Pawdroid/Free-servers",
       "score": 31,
-      "total_nodes": 14,
+      "total_nodes": 12,
       "links": [
         {
           "name": "sub",
           "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
           "type": "Base64",
-          "node_count": 14
+          "node_count": 12
         }
       ]
     }
   ],
   "subscriptions": [
-    "https://raw.githubusercontent.com/Vanic24/VPN/main/MIX",
-    "https://raw.githubusercontent.com/Vanic24/VPN/main/Sub3",
-    "https://raw.githubusercontent.com/Vanic24/VPN/main/8EB",
-    "https://raw.githubusercontent.com/Vanic24/VPN/main/9PB",
-    "https://raw.githubusercontent.com/vincent20240707/free-v2ray-nodes/main/nodes.txt",
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
-    "https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/2026/v2ray.txt",
-    "https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/2025/7/v2ray.txt",
-    "https://raw.githubusercontent.com/tglaoshiji/nodeshare/main/2025/8/clash.yaml",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vmess.txt",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/trojan.txt",
     "https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt",
-    "https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub"
   ],
   "failed_searches": 0,
   "failed_repositories": 0,
   "failed_downloads": 0,
-  "yaml_skipped": 6,
-  "total_nodes": 15182,
-  "unique_nodes": 3395,
-  "clash_nodes": 3297,
-  "clash_skipped": 98
+  "yaml_skipped": 1,
+  "total_nodes": 15890,
+  "unique_nodes": 3114,
+  "clash_nodes": 3031,
+  "clash_skipped": 83
 }
