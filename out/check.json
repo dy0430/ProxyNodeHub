@@ -1,69 +1,68 @@
 {
-  "generated_at": "2026-12-14T23:50:17Z",
+  "generated_at": "2026-12-15T17:30:34Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3031,
-  "working": 371,
-  "failed": 2660,
+  "total": 3169,
+  "working": 386,
+  "failed": 2783,
   "by_type": {
-    "hy2": 44,
-    "ss": 185,
+    "hy2": 36,
     "trojan": 21,
-    "vless": 38,
-    "vmess": 81,
-    "tuic": 1,
-    "ssr": 1
+    "vless": 37,
+    "vmess": 108,
+    "ss": 183,
+    "tuic": 1
   },
   "fastest": [
     {
-      "name": "hysteria2-2162190746",
-      "delay_ms": 188,
-      "type": "hy2"
-    },
-    {
-      "name": "hysteria2-2152213182",
-      "delay_ms": 190,
-      "type": "hy2"
-    },
-    {
-      "name": "shadowsocks-1958949299",
-      "delay_ms": 227,
+      "name": "shadowsocks-1827962976",
+      "delay_ms": 184,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959021485",
-      "delay_ms": 228,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1827963676",
-      "delay_ms": 229,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1959047522",
-      "delay_ms": 230,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-1959049524",
-      "delay_ms": 238,
-      "type": "ss"
-    },
-    {
-      "name": "hysteria2-2157327418",
-      "delay_ms": 239,
-      "type": "hy2"
-    },
-    {
-      "name": "node-131",
-      "delay_ms": 249,
+      "name": "node-106",
+      "delay_ms": 205,
       "type": "vmess"
     },
     {
-      "name": "shadowsocks-1870576345",
-      "delay_ms": 255,
+      "name": "shadowsocks-2074020386",
+      "delay_ms": 221,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1958949299",
+      "delay_ms": 232,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1828227588",
+      "delay_ms": 235,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-1827963043",
+      "delay_ms": 261,
+      "type": "ss"
+    },
+    {
+      "name": "hysteria2-2162190747",
+      "delay_ms": 277,
+      "type": "hy2"
+    },
+    {
+      "name": "@V2rayNPVTConfig-5",
+      "delay_ms": 278,
+      "type": "vmess"
+    },
+    {
+      "name": "@V2ray_Alpha🐂",
+      "delay_ms": 326,
+      "type": "ss"
+    },
+    {
+      "name": "@v2reya88-17",
+      "delay_ms": 338,
       "type": "ss"
     }
   ]
