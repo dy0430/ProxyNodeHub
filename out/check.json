@@ -1,68 +1,67 @@
 {
-  "generated_at": "2026-12-15T17:30:34Z",
+  "generated_at": "2026-12-16T08:15:21Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3169,
-  "working": 386,
-  "failed": 2783,
+  "total": 8492,
+  "working": 765,
+  "failed": 7727,
   "by_type": {
-    "hy2": 36,
-    "trojan": 21,
-    "vless": 37,
-    "vmess": 108,
-    "ss": 183,
-    "tuic": 1
+    "ss": 430,
+    "trojan": 22,
+    "vmess": 218,
+    "hy2": 22,
+    "vless": 73
   },
   "fastest": [
     {
-      "name": "shadowsocks-1827962976",
-      "delay_ms": 184,
+      "name": "🇺🇸 USA-7359",
+      "delay_ms": 215,
       "type": "ss"
     },
     {
-      "name": "node-106",
-      "delay_ms": 205,
-      "type": "vmess"
-    },
-    {
-      "name": "shadowsocks-2074020386",
-      "delay_ms": 221,
+      "name": "Tel-@ProxyMtAlpha🐩",
+      "delay_ms": 244,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1958949299",
-      "delay_ms": 232,
+      "name": "🇺🇸 USA-2471",
+      "delay_ms": 290,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1828227588",
-      "delay_ms": 235,
+      "name": "🇺🇸 USA-7148",
+      "delay_ms": 341,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1827963043",
-      "delay_ms": 261,
+      "name": "🇨🇭 Switzerland-4126",
+      "delay_ms": 354,
       "type": "ss"
     },
     {
-      "name": "hysteria2-2162190747",
-      "delay_ms": 277,
-      "type": "hy2"
-    },
-    {
-      "name": "@V2rayNPVTConfig-5",
-      "delay_ms": 278,
-      "type": "vmess"
-    },
-    {
-      "name": "@V2ray_Alpha🐂",
-      "delay_ms": 326,
+      "name": "@bored_vpn-2",
+      "delay_ms": 357,
       "type": "ss"
     },
     {
-      "name": "@v2reya88-17",
-      "delay_ms": 338,
+      "name": "Tel-@ProxyMtAlpha🫏",
+      "delay_ms": 387,
+      "type": "ss"
+    },
+    {
+      "name": "ᴛᴇʟᴇɢʀᴀᴍ-13",
+      "delay_ms": 392,
+      "type": "ss"
+    },
+    {
+      "name": "🇯🇵 Japan-4790",
+      "delay_ms": 395,
+      "type": "ss"
+    },
+    {
+      "name": "🇯🇵 Japan-8997",
+      "delay_ms": 397,
       "type": "ss"
     }
   ]
