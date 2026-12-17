@@ -1,70 +1,68 @@
 {
-  "generated_at": "2026-12-17T12:02:44Z",
+  "generated_at": "2026-12-17T21:37:36Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3257,
-  "working": 646,
-  "failed": 2611,
+  "total": 5291,
+  "working": 1322,
+  "failed": 3969,
   "by_type": {
-    "ss": 340,
-    "hy2": 22,
-    "trojan": 19,
-    "vmess": 223,
-    "vless": 39,
-    "ssr": 1,
-    "tuic": 2
+    "vless": 59,
+    "vmess": 361,
+    "ss": 819,
+    "trojan": 66,
+    "hy2": 17
   },
   "fastest": [
     {
-      "name": "shadowsocks-1827963043",
-      "delay_ms": 147,
+      "name": "node-311",
+      "delay_ms": 128,
+      "type": "vmess"
+    },
+    {
+      "name": "🏳️ ShatakVPN 791913",
+      "delay_ms": 135,
+      "type": "vmess"
+    },
+    {
+      "name": "node-299",
+      "delay_ms": 140,
+      "type": "vmess"
+    },
+    {
+      "name": "🇨🇦 🔥Join+Telegram:@Farah_VPN🟣",
+      "delay_ms": 141,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909760",
-      "delay_ms": 148,
+      "name": "node-328",
+      "delay_ms": 180,
+      "type": "vmess"
+    },
+    {
+      "name": "🔥Join+Telegram:@Farah_VPN🟣-43",
+      "delay_ms": 189,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909813",
-      "delay_ms": 152,
+      "name": "node-322",
+      "delay_ms": 225,
+      "type": "vmess"
+    },
+    {
+      "name": "node-313",
+      "delay_ms": 227,
+      "type": "vmess"
+    },
+    {
+      "name": "📍55@oneclickvpnkeys",
+      "delay_ms": 228,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174437901",
-      "delay_ms": 154,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2174909754",
-      "delay_ms": 156,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2174909805",
-      "delay_ms": 156,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2175252817",
-      "delay_ms": 160,
-      "type": "ss"
-    },
-    {
-      "name": "hysteria2-2170890825",
-      "delay_ms": 165,
-      "type": "hy2"
-    },
-    {
-      "name": "shadowsocks-2170321884",
-      "delay_ms": 169,
-      "type": "ss"
-    },
-    {
-      "name": "4Mohsen-3353",
-      "delay_ms": 170,
-      "type": "ssr"
+      "name": "node-325",
+      "delay_ms": 236,
+      "type": "vmess"
     }
   ]
 }
