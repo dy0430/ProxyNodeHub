@@ -1,68 +1,69 @@
 {
-  "generated_at": "2026-12-17T21:37:36Z",
+  "generated_at": "2026-12-18T03:04:42Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 5291,
-  "working": 1322,
-  "failed": 3969,
+  "total": 3497,
+  "working": 794,
+  "failed": 2703,
   "by_type": {
-    "vless": 59,
-    "vmess": 361,
-    "ss": 819,
-    "trojan": 66,
-    "hy2": 17
+    "hy2": 18,
+    "ss": 439,
+    "trojan": 13,
+    "vmess": 282,
+    "vless": 41,
+    "tuic": 1
   },
   "fastest": [
     {
-      "name": "node-311",
-      "delay_ms": 128,
-      "type": "vmess"
-    },
-    {
-      "name": "🏳️ ShatakVPN 791913",
-      "delay_ms": 135,
-      "type": "vmess"
-    },
-    {
-      "name": "node-299",
-      "delay_ms": 140,
-      "type": "vmess"
-    },
-    {
-      "name": "🇨🇦 🔥Join+Telegram:@Farah_VPN🟣",
-      "delay_ms": 141,
+      "name": "shadowsocks-2172650359",
+      "delay_ms": 160,
       "type": "ss"
     },
     {
-      "name": "node-328",
-      "delay_ms": 180,
-      "type": "vmess"
-    },
-    {
-      "name": "🔥Join+Telegram:@Farah_VPN🟣-43",
-      "delay_ms": 189,
+      "name": "shadowsocks-2177800952",
+      "delay_ms": 160,
       "type": "ss"
     },
     {
-      "name": "node-322",
-      "delay_ms": 225,
-      "type": "vmess"
-    },
-    {
-      "name": "node-313",
-      "delay_ms": 227,
-      "type": "vmess"
-    },
-    {
-      "name": "📍55@oneclickvpnkeys",
-      "delay_ms": 228,
+      "name": "shadowsocks-2175334240",
+      "delay_ms": 164,
       "type": "ss"
     },
     {
-      "name": "node-325",
-      "delay_ms": 236,
-      "type": "vmess"
+      "name": "shadowsocks-2174909750",
+      "delay_ms": 201,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2175252789",
+      "delay_ms": 201,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2178648898",
+      "delay_ms": 205,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2174909867",
+      "delay_ms": 208,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2172055606",
+      "delay_ms": 211,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2178649048",
+      "delay_ms": 211,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2174909834",
+      "delay_ms": 212,
+      "type": "ss"
     }
   ]
 }
