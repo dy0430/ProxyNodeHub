@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-19T11:12:56Z",
+  "generated_at": "2026-12-19T16:13:54Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 2553,
-  "working": 184,
-  "failed": 2369,
+  "total": 10638,
+  "working": 1407,
+  "failed": 9231,
   "by_type": {
-    "vless": 36,
-    "vmess": 84,
-    "trojan": 3,
-    "ss": 53,
-    "hy2": 7,
-    "tuic": 1
+    "ss": 902,
+    "trojan": 45,
+    "tuic": 13,
+    "vless": 42,
+    "vmess": 388,
+    "hy2": 17
   },
   "fastest": [
     {
-      "name": "🇺🇸-44",
-      "delay_ms": 79,
+      "name": "channel_@networld_vpn",
+      "delay_ms": 183,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-138.197.89.234-0279",
-      "delay_ms": 100,
+      "name": "@vpnsal-9",
+      "delay_ms": 219,
       "type": "ss"
     },
     {
-      "name": "ᴛᴇʟᴇɢʀᴀᴍ-13",
-      "delay_ms": 107,
+      "name": "filembad-71",
+      "delay_ms": 232,
       "type": "ss"
     },
     {
-      "name": "@V2rayNPVTConfig-16",
-      "delay_ms": 112,
-      "type": "vmess"
-    },
-    {
-      "name": "@VPNConnectd-2",
-      "delay_ms": 113,
+      "name": "@ShadowProxy66 🇺🇸-7",
+      "delay_ms": 234,
       "type": "ss"
     },
     {
-      "name": "@V2rayNPVTConfig-17",
-      "delay_ms": 115,
+      "name": "filembad-75",
+      "delay_ms": 234,
+      "type": "ss"
+    },
+    {
+      "name": "@V2ray_Alpha🏜️",
+      "delay_ms": 239,
+      "type": "ss"
+    },
+    {
+      "name": "@outline_ir-3",
+      "delay_ms": 246,
+      "type": "trojan"
+    },
+    {
+      "name": "🇺🇸-23",
+      "delay_ms": 258,
       "type": "vmess"
     },
     {
-      "name": "🇨🇦-4",
-      "delay_ms": 115,
-      "type": "vmess"
+      "name": "filembad-100",
+      "delay_ms": 265,
+      "type": "ss"
     },
     {
-      "name": "🇺🇸-33",
-      "delay_ms": 116,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸-37",
-      "delay_ms": 117,
-      "type": "vmess"
-    },
-    {
-      "name": "@V2rayNPVTConfig-10",
-      "delay_ms": 125,
-      "type": "vmess"
+      "name": "@ShadowProxy66 🇺🇸-12",
+      "delay_ms": 272,
+      "type": "ss"
     }
   ]
 }
