@@ -1,68 +1,67 @@
 {
-  "generated_at": "2026-12-19T16:13:54Z",
+  "generated_at": "2026-12-19T20:42:10Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 10638,
-  "working": 1407,
-  "failed": 9231,
+  "total": 5809,
+  "working": 1526,
+  "failed": 4283,
   "by_type": {
-    "ss": 902,
-    "trojan": 45,
-    "tuic": 13,
-    "vless": 42,
-    "vmess": 388,
-    "hy2": 17
+    "ss": 673,
+    "vmess": 760,
+    "vless": 36,
+    "trojan": 39,
+    "hy2": 18
   },
   "fastest": [
     {
-      "name": "channel_@networld_vpn",
-      "delay_ms": 183,
+      "name": "UN - UN284 - udptoos.com",
+      "delay_ms": 354,
       "type": "ss"
     },
     {
-      "name": "@vpnsal-9",
-      "delay_ms": 219,
+      "name": "UN - UN150 - udptoos.com",
+      "delay_ms": 361,
       "type": "ss"
     },
     {
-      "name": "filembad-71",
-      "delay_ms": 232,
+      "name": "UN - UN527 - udptoos.com",
+      "delay_ms": 363,
       "type": "ss"
     },
     {
-      "name": "@ShadowProxy66 🇺🇸-7",
-      "delay_ms": 234,
+      "name": "UN - UN526 - udptoos.com",
+      "delay_ms": 376,
       "type": "ss"
     },
     {
-      "name": "filembad-75",
-      "delay_ms": 234,
+      "name": "UN - UN16 - udptoos.com",
+      "delay_ms": 395,
       "type": "ss"
     },
     {
-      "name": "@V2ray_Alpha🏜️",
-      "delay_ms": 239,
+      "name": "UN - UN275 - udptoos.com",
+      "delay_ms": 408,
       "type": "ss"
     },
     {
-      "name": "@outline_ir-3",
-      "delay_ms": 246,
-      "type": "trojan"
-    },
-    {
-      "name": "🇺🇸-23",
-      "delay_ms": 258,
-      "type": "vmess"
-    },
-    {
-      "name": "filembad-100",
-      "delay_ms": 265,
+      "name": "shadowsocks-2179486806",
+      "delay_ms": 410,
       "type": "ss"
     },
     {
-      "name": "@ShadowProxy66 🇺🇸-12",
-      "delay_ms": 272,
+      "name": "shadowsocks-2174909887",
+      "delay_ms": 411,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2179486783",
+      "delay_ms": 411,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2176858589",
+      "delay_ms": 432,
       "type": "ss"
     }
   ]
