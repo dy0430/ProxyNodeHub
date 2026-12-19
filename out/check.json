@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-19T02:59:43Z",
+  "generated_at": "2026-12-19T11:12:56Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 5007,
-  "working": 1160,
-  "failed": 3847,
+  "total": 2553,
+  "working": 184,
+  "failed": 2369,
   "by_type": {
-    "vmess": 646,
-    "vless": 74,
-    "trojan": 29,
-    "hy2": 15,
-    "ss": 393,
-    "tuic": 3
+    "vless": 36,
+    "vmess": 84,
+    "trojan": 3,
+    "ss": 53,
+    "hy2": 7,
+    "tuic": 1
   },
   "fastest": [
     {
-      "name": "shadowsocks-2175252768",
-      "delay_ms": 175,
+      "name": "🇺🇸-44",
+      "delay_ms": 79,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252822",
-      "delay_ms": 176,
+      "name": "🇺🇸US-138.197.89.234-0279",
+      "delay_ms": 100,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1827962976",
-      "delay_ms": 196,
+      "name": "ᴛᴇʟᴇɢʀᴀᴍ-13",
+      "delay_ms": 107,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252715",
-      "delay_ms": 196,
+      "name": "@V2rayNPVTConfig-16",
+      "delay_ms": 112,
+      "type": "vmess"
+    },
+    {
+      "name": "@VPNConnectd-2",
+      "delay_ms": 113,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178649286",
-      "delay_ms": 277,
-      "type": "ss"
+      "name": "@V2rayNPVTConfig-17",
+      "delay_ms": 115,
+      "type": "vmess"
     },
     {
-      "name": "shadowsocks-2177314660",
-      "delay_ms": 285,
-      "type": "ss"
+      "name": "🇨🇦-4",
+      "delay_ms": 115,
+      "type": "vmess"
     },
     {
-      "name": "shadowsocks-2179486767",
-      "delay_ms": 289,
-      "type": "ss"
+      "name": "🇺🇸-33",
+      "delay_ms": 116,
+      "type": "vmess"
     },
     {
-      "name": "shadowsocks-2170321882",
-      "delay_ms": 292,
-      "type": "ss"
+      "name": "🇺🇸-37",
+      "delay_ms": 117,
+      "type": "vmess"
     },
     {
-      "name": "shadowsocks-2181825009",
-      "delay_ms": 297,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2178648963",
-      "delay_ms": 306,
-      "type": "ss"
+      "name": "@V2rayNPVTConfig-10",
+      "delay_ms": 125,
+      "type": "vmess"
     }
   ]
 }
