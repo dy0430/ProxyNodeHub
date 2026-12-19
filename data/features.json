@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 9089,
-    "LastAnalyzed": "2026-12-18T21:25:23.1322558+00:00",
-    "AnalysisCount": 74,
+    "TotalNodes": 9014,
+    "LastAnalyzed": "2026-12-19T02:59:33.2080364+00:00",
+    "AnalysisCount": 75,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -63,8 +63,8 @@
       "sub"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-18T21:25:22.94114+00:00",
-    "AnalysisCount": 59,
+    "LastAnalyzed": "2026-12-19T02:59:33.3851879+00:00",
+    "AnalysisCount": 60,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -94,8 +94,8 @@
       "sub.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-18T21:25:24.1309373+00:00",
-    "AnalysisCount": 48,
+    "LastAnalyzed": "2026-12-19T02:59:33.0812198+00:00",
+    "AnalysisCount": 49,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -103,8 +103,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-18T03:04:32.3971437+00:00",
-    "AnalysisCount": 5,
+    "LastAnalyzed": "2026-12-19T02:59:33.9955869+00:00",
+    "AnalysisCount": 6,
     "IsReliable": false
   },
   "free-proxy-nodes/free-nodes": {
@@ -112,8 +112,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-18T03:04:32.6550866+00:00",
-    "AnalysisCount": 3,
+    "LastAnalyzed": "2026-12-19T02:59:33.9593253+00:00",
+    "AnalysisCount": 4,
     "IsReliable": false
   },
   "skka3134/Free-servers": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-18T21:25:23.4832774+00:00",
-    "AnalysisCount": 33,
+    "LastAnalyzed": "2026-12-19T02:59:33.9308308+00:00",
+    "AnalysisCount": 34,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -284,8 +284,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-17T03:50:45.5431411+00:00",
-    "AnalysisCount": 6,
+    "LastAnalyzed": "2026-12-19T02:59:33.8039969+00:00",
+    "AnalysisCount": 7,
     "IsReliable": false
   },
   "nodesradar/nodesradar-tr": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 37,
-    "LastAnalyzed": "2026-12-18T21:25:23.0607011+00:00",
-    "AnalysisCount": 18,
+    "TotalNodes": 798,
+    "LastAnalyzed": "2026-12-19T02:59:33.0812147+00:00",
+    "AnalysisCount": 19,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -589,9 +589,9 @@
       "output/v2ray-base64.txt",
       "output/clash.yaml"
     ],
-    "TotalNodes": 1991,
-    "LastAnalyzed": "2026-12-18T21:25:23.179581+00:00",
-    "AnalysisCount": 29,
+    "TotalNodes": 1989,
+    "LastAnalyzed": "2026-12-19T02:59:33.0812079+00:00",
+    "AnalysisCount": 30,
     "IsReliable": true
   },
   "chenzhihan1751-cyber/node-sub-zixf": {
@@ -720,8 +720,8 @@
       "nodes.txt"
     ],
     "TotalNodes": 50,
-    "LastAnalyzed": "2026-12-18T03:04:32.3539061+00:00",
-    "AnalysisCount": 2,
+    "LastAnalyzed": "2026-12-19T02:59:33.6850072+00:00",
+    "AnalysisCount": 3,
     "IsReliable": true
   },
   "VPNforWindowsSub/configs": {
