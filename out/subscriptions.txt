@@ -1,3 +1,6 @@
+https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt
+https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.yaml
+https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vless.txt
@@ -8,4 +11,8 @@ https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vl
 https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vmess.txt
 https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/trojan.txt
 https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt
+https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-normal.txt
+https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt
+https://raw.githubusercontent.com/Elmoshy/aenet-subs/main/subs.txt
+https://raw.githubusercontent.com/Elmoshy/aenet-subs/main/nodes.txt
 https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
