@@ -1,70 +1,69 @@
 {
-  "generated_at": "2026-12-20T02:45:08Z",
+  "generated_at": "2026-12-20T11:22:05Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3459,
-  "working": 814,
-  "failed": 2645,
+  "total": 3310,
+  "working": 725,
+  "failed": 2585,
   "by_type": {
-    "ss": 376,
-    "vless": 48,
     "vmess": 353,
-    "trojan": 13,
-    "hy2": 21,
-    "ssr": 1,
-    "tuic": 2
+    "trojan": 16,
+    "hy2": 28,
+    "ss": 303,
+    "vless": 23,
+    "ssr": 2
   },
   "fastest": [
     {
-      "name": "🇺🇸247163",
-      "delay_ms": 164,
+      "name": "shadowsocks-2175252817",
+      "delay_ms": 239,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909754",
-      "delay_ms": 172,
+      "name": "shadowsocks-2185170275",
+      "delay_ms": 242,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178648990",
-      "delay_ms": 177,
+      "name": "shadowsocks-2174909751",
+      "delay_ms": 245,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178649331",
-      "delay_ms": 177,
+      "name": "shadowsocks-2179486734",
+      "delay_ms": 246,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178648860",
-      "delay_ms": 180,
+      "name": "shadowsocks-2174909780",
+      "delay_ms": 247,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909760",
-      "delay_ms": 181,
+      "name": "shadowsocks-2179487673",
+      "delay_ms": 247,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178548167",
-      "delay_ms": 181,
+      "name": "shadowsocks-2172055606",
+      "delay_ms": 248,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178649302",
-      "delay_ms": 181,
+      "name": "shadowsocks-2175252711",
+      "delay_ms": 249,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2184104631",
-      "delay_ms": 183,
+      "name": "shadowsocks-2178648984",
+      "delay_ms": 251,
       "type": "ss"
     },
     {
-      "name": "@V2rayNPVTConfig-15",
-      "delay_ms": 221,
-      "type": "vmess"
+      "name": "shadowsocks-2185170248",
+      "delay_ms": 251,
+      "type": "ss"
     }
   ]
 }
