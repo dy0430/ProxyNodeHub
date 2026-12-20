@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8990,
-    "LastAnalyzed": "2026-12-19T20:42:00.7953753+00:00",
-    "AnalysisCount": 78,
+    "TotalNodes": 8594,
+    "LastAnalyzed": "2026-12-20T02:44:57.4576046+00:00",
+    "AnalysisCount": 79,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -63,8 +63,8 @@
       "sub"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-19T20:42:01.3881794+00:00",
-    "AnalysisCount": 63,
+    "LastAnalyzed": "2026-12-20T02:44:58.0561298+00:00",
+    "AnalysisCount": 64,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -82,9 +82,9 @@
     "KnownSubPaths": [
       "nodes.txt"
     ],
-    "TotalNodes": 10,
-    "LastAnalyzed": "2026-12-18T11:45:12.3450768+00:00",
-    "AnalysisCount": 15,
+    "TotalNodes": 18,
+    "LastAnalyzed": "2026-12-20T02:44:57.6895829+00:00",
+    "AnalysisCount": 16,
     "IsReliable": true
   },
   "Andrejewild/bypass-whitelist-vpn": {
@@ -94,8 +94,8 @@
       "sub.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-19T20:42:00.5602417+00:00",
-    "AnalysisCount": 51,
+    "LastAnalyzed": "2026-12-20T02:44:58.4906412+00:00",
+    "AnalysisCount": 52,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-19T20:42:01.6684006+00:00",
-    "AnalysisCount": 35,
+    "LastAnalyzed": "2026-12-20T02:44:58.5090753+00:00",
+    "AnalysisCount": 36,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -266,8 +266,8 @@
       "2025/8/clash.yaml"
     ],
     "TotalNodes": 169,
-    "LastAnalyzed": "2026-12-17T03:50:45.6846493+00:00",
-    "AnalysisCount": 5,
+    "LastAnalyzed": "2026-12-20T02:44:58.8293683+00:00",
+    "AnalysisCount": 6,
     "IsReliable": true
   },
   "nodesfree/nodesfree.github.io": {
@@ -399,9 +399,9 @@
       "sub/verified.txt",
       "sub/ipv6_only.txt"
     ],
-    "TotalNodes": 919,
-    "LastAnalyzed": "2026-12-16T20:33:27.7086458+00:00",
-    "AnalysisCount": 6,
+    "TotalNodes": 1366,
+    "LastAnalyzed": "2026-12-19T20:42:01.3675128+00:00",
+    "AnalysisCount": 7,
     "IsReliable": false
   },
   "liuarui/komari-plugin-kns": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 35,
-    "LastAnalyzed": "2026-12-19T20:42:01.0185644+00:00",
-    "AnalysisCount": 21,
+    "TotalNodes": 40,
+    "LastAnalyzed": "2026-12-20T02:44:57.7211294+00:00",
+    "AnalysisCount": 22,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -589,9 +589,9 @@
       "output/v2ray-base64.txt",
       "output/clash.yaml"
     ],
-    "TotalNodes": 1995,
-    "LastAnalyzed": "2026-12-19T20:42:00.5639479+00:00",
-    "AnalysisCount": 32,
+    "TotalNodes": 1994,
+    "LastAnalyzed": "2026-12-20T02:44:57.6787315+00:00",
+    "AnalysisCount": 33,
     "IsReliable": true
   },
   "chenzhihan1751-cyber/node-sub-zixf": {
@@ -720,8 +720,8 @@
       "nodes.txt"
     ],
     "TotalNodes": 50,
-    "LastAnalyzed": "2026-12-19T02:59:33.6850072+00:00",
-    "AnalysisCount": 3,
+    "LastAnalyzed": "2026-12-20T02:44:58.671112+00:00",
+    "AnalysisCount": 4,
     "IsReliable": true
   },
   "VPNforWindowsSub/configs": {
