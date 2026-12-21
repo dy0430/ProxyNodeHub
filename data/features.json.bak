@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8649,
-    "LastAnalyzed": "2026-12-21T03:00:17.9682878+00:00",
-    "AnalysisCount": 83,
+    "TotalNodes": 8746,
+    "LastAnalyzed": "2026-12-21T13:46:47.753996+00:00",
+    "AnalysisCount": 84,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-21T03:00:18.7952475+00:00",
-    "AnalysisCount": 68,
+    "TotalNodes": 8,
+    "LastAnalyzed": "2026-12-21T13:46:47.679816+00:00",
+    "AnalysisCount": 69,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -94,8 +94,8 @@
       "sub.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-20T20:53:34.3617185+00:00",
-    "AnalysisCount": 54,
+    "LastAnalyzed": "2026-12-21T13:46:48.7836617+00:00",
+    "AnalysisCount": 55,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -121,8 +121,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-17T12:02:33.0396624+00:00",
-    "AnalysisCount": 4,
+    "LastAnalyzed": "2026-12-21T13:46:48.8482644+00:00",
+    "AnalysisCount": 5,
     "IsReliable": false
   },
   "lerjtl/Testfree": {
@@ -143,9 +143,9 @@
       "clash.yaml",
       "shadowrocket.txt"
     ],
-    "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-17T12:02:33.2377226+00:00",
-    "AnalysisCount": 4,
+    "TotalNodes": 8,
+    "LastAnalyzed": "2026-12-21T13:46:49.0058983+00:00",
+    "AnalysisCount": 5,
     "IsReliable": true
   },
   "ssnn20012001-bot/v2ray-sub": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-21T03:00:19.3522809+00:00",
-    "AnalysisCount": 38,
+    "LastAnalyzed": "2026-12-21T13:46:48.1193934+00:00",
+    "AnalysisCount": 39,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 40,
-    "LastAnalyzed": "2026-12-21T03:00:18.8697317+00:00",
-    "AnalysisCount": 26,
+    "TotalNodes": 38,
+    "LastAnalyzed": "2026-12-21T13:46:47.800941+00:00",
+    "AnalysisCount": 27,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -589,9 +589,9 @@
       "output/v2ray-base64.txt",
       "output/clash.yaml"
     ],
-    "TotalNodes": 1992,
-    "LastAnalyzed": "2026-12-21T03:00:18.2305498+00:00",
-    "AnalysisCount": 37,
+    "TotalNodes": 1994,
+    "LastAnalyzed": "2026-12-21T13:46:47.8804914+00:00",
+    "AnalysisCount": 38,
     "IsReliable": true
   },
   "chenzhihan1751-cyber/node-sub-zixf": {
@@ -777,9 +777,9 @@
       "subs.txt",
       "nodes.txt"
     ],
-    "TotalNodes": 7,
-    "LastAnalyzed": "2026-12-20T16:30:08.7205752+00:00",
-    "AnalysisCount": 1,
+    "TotalNodes": 8,
+    "LastAnalyzed": "2026-12-21T13:46:48.506393+00:00",
+    "AnalysisCount": 2,
     "IsReliable": true
   },
   "KazuhaHub/Passwall-Sub-Panel": {
@@ -787,8 +787,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-20T16:30:08.607058+00:00",
-    "AnalysisCount": 1,
+    "LastAnalyzed": "2026-12-21T03:00:18.9646271+00:00",
+    "AnalysisCount": 2,
     "IsReliable": false
   },
   "kottregrossmeyer-lab/one-click-vps-deploy": {
