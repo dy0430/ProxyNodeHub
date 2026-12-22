@@ -1,69 +1,68 @@
 {
-  "generated_at": "2026-12-22T04:46:34Z",
+  "generated_at": "2026-12-22T13:09:24Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 5340,
-  "working": 831,
-  "failed": 4509,
+  "total": 6510,
+  "working": 1761,
+  "failed": 4749,
   "by_type": {
-    "vless": 87,
-    "vmess": 350,
-    "trojan": 12,
-    "hy2": 15,
-    "ss": 363,
-    "ssr": 1,
-    "tuic": 3
+    "ss": 967,
+    "vmess": 636,
+    "vless": 30,
+    "trojan": 111,
+    "hy2": 16,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "🇺🇸-245",
-      "delay_ms": 221,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2178649343",
-      "delay_ms": 225,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2178649238",
-      "delay_ms": 254,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸US-138.197.89.234-0178",
-      "delay_ms": 255,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2175334237",
-      "delay_ms": 256,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2182187935",
-      "delay_ms": 259,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2059002724",
-      "delay_ms": 260,
-      "type": "ss"
-    },
-    {
-      "name": "13081@proxy_online_net",
-      "delay_ms": 262,
+      "name": "node-8903",
+      "delay_ms": 369,
       "type": "vmess"
     },
     {
-      "name": "shadowsocks-2172650379",
-      "delay_ms": 262,
+      "name": "🇺🇸US-38.121.43.231-0176",
+      "delay_ms": 372,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909855",
-      "delay_ms": 264,
+      "name": "🏳️ ShatakVPN 974968",
+      "delay_ms": 372,
+      "type": "ss"
+    },
+    {
+      "name": "🔥Join+Telegram:@Farah_VPN🟣-43",
+      "delay_ms": 372,
+      "type": "ss"
+    },
+    {
+      "name": "hamedp71::🇺🇸-8",
+      "delay_ms": 374,
+      "type": "ss"
+    },
+    {
+      "name": "🔥Join+Telegram:@Farah_VPN🟣-49",
+      "delay_ms": 374,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸 506 - US - SS/AEAD - 19999",
+      "delay_ms": 375,
+      "type": "ss"
+    },
+    {
+      "name": "US 🇺🇸 | @Raydikalx | C523D9",
+      "delay_ms": 379,
+      "type": "ss"
+    },
+    {
+      "name": "US 🇺🇸 | @Raydikalx | 491DDE",
+      "delay_ms": 389,
+      "type": "ss"
+    },
+    {
+      "name": "🏳️ ShatakVPN 645370",
+      "delay_ms": 392,
       "type": "ss"
     }
   ]
