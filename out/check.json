@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-22T13:09:24Z",
+  "generated_at": "2026-12-23T03:57:26Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 6510,
-  "working": 1761,
-  "failed": 4749,
+  "total": 3694,
+  "working": 935,
+  "failed": 2759,
   "by_type": {
-    "ss": 967,
-    "vmess": 636,
-    "vless": 30,
-    "trojan": 111,
-    "hy2": 16,
-    "ssr": 1
+    "vmess": 450,
+    "trojan": 14,
+    "ss": 423,
+    "hy2": 15,
+    "vless": 29,
+    "tuic": 4
   },
   "fastest": [
     {
-      "name": "node-8903",
-      "delay_ms": 369,
+      "name": "48 - 220ms - 20.0mb/s",
+      "delay_ms": 103,
       "type": "vmess"
     },
     {
-      "name": "🇺🇸US-38.121.43.231-0176",
-      "delay_ms": 372,
+      "name": "shadowsocks-2175252768",
+      "delay_ms": 121,
       "type": "ss"
     },
     {
-      "name": "🏳️ ShatakVPN 974968",
-      "delay_ms": 372,
+      "name": "shadowsocks-2181825020",
+      "delay_ms": 123,
       "type": "ss"
     },
     {
-      "name": "🔥Join+Telegram:@Farah_VPN🟣-43",
-      "delay_ms": 372,
+      "name": "🇺🇸-25",
+      "delay_ms": 123,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-2178548167",
+      "delay_ms": 126,
       "type": "ss"
     },
     {
-      "name": "hamedp71::🇺🇸-8",
-      "delay_ms": 374,
+      "name": "shadowsocks-2208015665",
+      "delay_ms": 129,
       "type": "ss"
     },
     {
-      "name": "🔥Join+Telegram:@Farah_VPN🟣-49",
-      "delay_ms": 374,
+      "name": "shadowsocks-2179486735",
+      "delay_ms": 133,
       "type": "ss"
     },
     {
-      "name": "🇺🇸 506 - US - SS/AEAD - 19999",
-      "delay_ms": 375,
+      "name": "43 - 380ms - 20.5mb/s - @V2All",
+      "delay_ms": 138,
       "type": "ss"
     },
     {
-      "name": "US 🇺🇸 | @Raydikalx | C523D9",
-      "delay_ms": 379,
+      "name": "shadowsocks-2175252822",
+      "delay_ms": 138,
       "type": "ss"
     },
     {
-      "name": "US 🇺🇸 | @Raydikalx | 491DDE",
-      "delay_ms": 389,
-      "type": "ss"
-    },
-    {
-      "name": "🏳️ ShatakVPN 645370",
-      "delay_ms": 392,
+      "name": "shadowsocks-2193744070",
+      "delay_ms": 138,
       "type": "ss"
     }
   ]
