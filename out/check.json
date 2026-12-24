@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-23T22:24:54Z",
+  "generated_at": "2026-12-24T04:00:20Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 6036,
-  "working": 1586,
-  "failed": 4450,
+  "total": 6431,
+  "working": 1520,
+  "failed": 4911,
   "by_type": {
-    "ss": 627,
-    "vmess": 877,
-    "vless": 32,
-    "trojan": 27,
-    "hy2": 21,
+    "ss": 411,
+    "vmess": 1018,
+    "trojan": 26,
+    "vless": 44,
+    "hy2": 19,
     "tuic": 2
   },
   "fastest": [
     {
-      "name": "shadowsocks-2178648895",
-      "delay_ms": 21,
+      "name": "shadowsocks-2186688372",
+      "delay_ms": 432,
       "type": "ss"
     },
     {
-      "name": "node-4948",
-      "delay_ms": 31,
-      "type": "vmess"
-    },
-    {
-      "name": "node-5230",
-      "delay_ms": 36,
-      "type": "vmess"
-    },
-    {
-      "name": "node-5250",
-      "delay_ms": 36,
-      "type": "vmess"
-    },
-    {
-      "name": "node-5227",
-      "delay_ms": 40,
-      "type": "vmess"
-    },
-    {
-      "name": "shadowsocks-2179486721",
-      "delay_ms": 42,
+      "name": "shadowsocks-2185170283",
+      "delay_ms": 447,
       "type": "ss"
     },
     {
-      "name": "node-5237",
-      "delay_ms": 44,
+      "name": "shadowsocks-2176858595",
+      "delay_ms": 448,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸-45",
+      "delay_ms": 481,
       "type": "vmess"
     },
     {
-      "name": "shadowsocks-2178649061",
-      "delay_ms": 44,
+      "name": "@VPsave-17",
+      "delay_ms": 482,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-2174909760",
+      "delay_ms": 513,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252729",
-      "delay_ms": 47,
+      "name": "shadowsocks-2178649243",
+      "delay_ms": 515,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2176858589",
-      "delay_ms": 47,
+      "name": "shadowsocks-2179486773",
+      "delay_ms": 515,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2178648828",
+      "delay_ms": 518,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2181825002",
+      "delay_ms": 518,
       "type": "ss"
     }
   ]
