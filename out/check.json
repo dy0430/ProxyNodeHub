@@ -1,70 +1,69 @@
 {
-  "generated_at": "2026-12-24T12:56:28Z",
+  "generated_at": "2026-12-24T22:19:51Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 6497,
-  "working": 1788,
-  "failed": 4709,
+  "total": 4286,
+  "working": 1181,
+  "failed": 3105,
   "by_type": {
-    "ss": 949,
-    "vless": 17,
-    "vmess": 726,
-    "trojan": 75,
-    "hy2": 17,
-    "ssr": 3,
-    "tuic": 1
+    "vmess": 421,
+    "vless": 37,
+    "ss": 693,
+    "trojan": 14,
+    "hy2": 14,
+    "tuic": 2
   },
   "fastest": [
     {
-      "name": "🇺🇸 SSR",
-      "delay_ms": 375,
-      "type": "ssr"
-    },
-    {
-      "name": "🇺🇸 483 - US - SS/AEAD - 19999",
-      "delay_ms": 396,
+      "name": "shadowsocks-2174909754",
+      "delay_ms": 200,
       "type": "ss"
     },
     {
-      "name": "未知 SS-18 | free-nodes-5",
-      "delay_ms": 476,
+      "name": "shadowsocks-2175334237",
+      "delay_ms": 214,
       "type": "ss"
     },
     {
-      "name": "US 🇺🇸 | @Raydikalx | DC59BD",
-      "delay_ms": 522,
+      "name": "shadowsocks-2178649243",
+      "delay_ms": 214,
       "type": "ss"
     },
     {
-      "name": "US 🇺🇸 | @Raydikalx | 846018",
-      "delay_ms": 525,
+      "name": "shadowsocks-2179486689",
+      "delay_ms": 216,
       "type": "ss"
     },
     {
-      "name": "hamedp71::🏴‍☠️-12",
-      "delay_ms": 525,
+      "name": "shadowsocks-2178649331",
+      "delay_ms": 217,
       "type": "ss"
     },
     {
-      "name": "🔥Join+Telegram:@Farah_VPN🟣-39",
-      "delay_ms": 531,
+      "name": "shadowsocks-2178648860",
+      "delay_ms": 218,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2213886455",
-      "delay_ms": 548,
+      "name": "shadowsocks-2174909760",
+      "delay_ms": 219,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2185170047",
-      "delay_ms": 550,
+      "name": "shadowsocks-2178648830",
+      "delay_ms": 222,
       "type": "ss"
     },
     {
-      "name": "node-8884",
-      "delay_ms": 553,
-      "type": "vmess"
+      "name": "UN - UN394 - udptoos.com",
+      "delay_ms": 236,
+      "type": "ss"
+    },
+    {
+      "name": "shadowsocks-2208015650",
+      "delay_ms": 242,
+      "type": "ss"
     }
   ]
 }
