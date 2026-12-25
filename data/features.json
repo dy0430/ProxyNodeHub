@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8775,
-    "LastAnalyzed": "2026-12-24T22:19:40.7756994+00:00",
-    "AnalysisCount": 94,
+    "TotalNodes": 8772,
+    "LastAnalyzed": "2026-12-25T03:47:20.368151+00:00",
+    "AnalysisCount": 95,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 7,
-    "LastAnalyzed": "2026-12-24T22:19:40.7625742+00:00",
-    "AnalysisCount": 79,
+    "TotalNodes": 12,
+    "LastAnalyzed": "2026-12-25T03:47:20.7082862+00:00",
+    "AnalysisCount": 80,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -82,9 +82,9 @@
     "KnownSubPaths": [
       "nodes.txt"
     ],
-    "TotalNodes": 4,
-    "LastAnalyzed": "2026-12-23T22:24:44.8680205+00:00",
-    "AnalysisCount": 21,
+    "TotalNodes": 14,
+    "LastAnalyzed": "2026-12-25T03:47:21.2393015+00:00",
+    "AnalysisCount": 22,
     "IsReliable": true
   },
   "Andrejewild/bypass-whitelist-vpn": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-24T22:19:41.1183174+00:00",
-    "AnalysisCount": 44,
+    "LastAnalyzed": "2026-12-25T03:47:21.0125766+00:00",
+    "AnalysisCount": 45,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 31,
-    "LastAnalyzed": "2026-12-24T22:19:41.0909903+00:00",
-    "AnalysisCount": 37,
+    "TotalNodes": 36,
+    "LastAnalyzed": "2026-12-25T03:47:20.2759419+00:00",
+    "AnalysisCount": 38,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -590,8 +590,8 @@
       "output/clash.yaml"
     ],
     "TotalNodes": 1992,
-    "LastAnalyzed": "2026-12-24T22:19:41.8148725+00:00",
-    "AnalysisCount": 48,
+    "LastAnalyzed": "2026-12-25T03:47:20.3614544+00:00",
+    "AnalysisCount": 49,
     "IsReliable": true
   },
   "chenzhihan1751-cyber/node-sub-zixf": {
@@ -768,8 +768,8 @@
       "top100_sub.txt"
     ],
     "TotalNodes": 100,
-    "LastAnalyzed": "2026-12-24T04:00:11.881575+00:00",
-    "AnalysisCount": 4,
+    "LastAnalyzed": "2026-12-25T03:47:20.9443877+00:00",
+    "AnalysisCount": 5,
     "IsReliable": true
   },
   "Elmoshy/aenet-subs": {
@@ -779,9 +779,9 @@
       "subs.txt",
       "nodes.txt"
     ],
-    "TotalNodes": 8,
-    "LastAnalyzed": "2026-12-21T13:46:48.506393+00:00",
-    "AnalysisCount": 2,
+    "TotalNodes": 11,
+    "LastAnalyzed": "2026-12-25T03:47:21.3388497+00:00",
+    "AnalysisCount": 3,
     "IsReliable": true
   },
   "KazuhaHub/Passwall-Sub-Panel": {
@@ -844,9 +844,18 @@
       "USA-Vless-[@BS1388].txt",
       "USA-Vless-[@BS1388]_b64.txt"
     ],
-    "TotalNodes": 191,
-    "LastAnalyzed": "2026-12-24T22:19:41.0558679+00:00",
-    "AnalysisCount": 1,
+    "TotalNodes": 620,
+    "LastAnalyzed": "2026-12-25T03:47:21.0548357+00:00",
+    "AnalysisCount": 2,
     "IsReliable": true
+  },
+  "freevpnssr/freevpnssr.github.io": {
+    "FullName": "freevpnssr/freevpnssr.github.io",
+    "Category": 0,
+    "KnownSubPaths": [],
+    "TotalNodes": 0,
+    "LastAnalyzed": "2026-12-25T03:47:20.2476581+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": false
   }
 }
