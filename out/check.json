@@ -1,69 +1,70 @@
 {
-  "generated_at": "2026-12-25T12:48:45Z",
+  "generated_at": "2026-12-25T22:17:58Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 5439,
-  "working": 1389,
-  "failed": 4050,
+  "total": 4764,
+  "working": 1612,
+  "failed": 3152,
   "by_type": {
-    "ss": 664,
-    "vless": 25,
-    "vmess": 670,
-    "trojan": 5,
-    "hy2": 24,
-    "tuic": 1
+    "ss": 640,
+    "vmess": 902,
+    "trojan": 11,
+    "vless": 35,
+    "hy2": 20,
+    "tuic": 3,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "shadowsocks-2179486689",
-      "delay_ms": 221,
+      "name": "UN - UN403 - udptoos.com",
+      "delay_ms": 132,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2211324401",
-      "delay_ms": 238,
+      "name": "UN - UN361 - udptoos.com",
+      "delay_ms": 138,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2212404478",
-      "delay_ms": 249,
+      "name": "UN - UN379 - udptoos.com",
+      "delay_ms": 139,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2178649240",
-      "delay_ms": 250,
+      "name": "UN - UN384 - udptoos.com",
+      "delay_ms": 139,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174909811",
-      "delay_ms": 251,
+      "name": "US-VMESS-59ms-020",
+      "delay_ms": 142,
+      "type": "vmess"
+    },
+    {
+      "name": "US-VMESS-57ms-015",
+      "delay_ms": 143,
+      "type": "vmess"
+    },
+    {
+      "name": "UN - UN259 - udptoos.com",
+      "delay_ms": 144,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2179486725",
-      "delay_ms": 256,
-      "type": "ss"
+      "name": "US-VMESS-51ms-006",
+      "delay_ms": 145,
+      "type": "vmess"
     },
     {
-      "name": "shadowsocks-2179486736",
-      "delay_ms": 256,
-      "type": "ss"
+      "name": "US-VMESS-55ms-011",
+      "delay_ms": 145,
+      "type": "vmess"
     },
     {
-      "name": "shadowsocks-2178648990",
-      "delay_ms": 257,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2174909848",
-      "delay_ms": 260,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2174909826",
-      "delay_ms": 275,
-      "type": "ss"
+      "name": "US-VMESS-59ms-018",
+      "delay_ms": 145,
+      "type": "vmess"
     }
   ]
 }
