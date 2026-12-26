@@ -1,68 +1,69 @@
 {
-  "generated_at": "2026-12-26T12:05:44Z",
+  "generated_at": "2026-12-26T21:12:47Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 6488,
-  "working": 2701,
-  "failed": 3787,
+  "total": 5930,
+  "working": 1756,
+  "failed": 4174,
   "by_type": {
-    "vmess": 766,
-    "trojan": 14,
-    "ss": 1849,
-    "tuic": 4,
-    "vless": 51,
-    "hy2": 17
+    "vless": 52,
+    "vmess": 677,
+    "trojan": 55,
+    "ss": 952,
+    "hy2": 18,
+    "tuic": 1,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "🇺🇸US_714|1.6MB/s|F003-260618 [71c181ef5d8a]",
-      "delay_ms": 181,
+      "name": "@V2rayNPVTConfig-19",
+      "delay_ms": 48,
+      "type": "vmess"
+    },
+    {
+      "name": "node-3352",
+      "delay_ms": 72,
+      "type": "vmess"
+    },
+    {
+      "name": "🇺🇸 SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080",
+      "delay_ms": 76,
+      "type": "ssr"
+    },
+    {
+      "name": "shadowsocks-2174437891",
+      "delay_ms": 77,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_688|1.5MB/s|F003-260618 [100115db3c87]",
-      "delay_ms": 200,
+      "name": "shadowsocks-2185170288",
+      "delay_ms": 78,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_187|1.7MB/s|A001-260618 [363f459d8a80]",
-      "delay_ms": 216,
+      "name": "node-3579",
+      "delay_ms": 81,
+      "type": "vmess"
+    },
+    {
+      "name": "node-3308",
+      "delay_ms": 82,
+      "type": "vmess"
+    },
+    {
+      "name": "CA 🇨🇦 | @Raydikalx | 9BE4EA",
+      "delay_ms": 88,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_18|3.3MB/s|M003-260806 [0164a564dc97]",
-      "delay_ms": 219,
+      "name": "hamedp71::🏴‍☠️-28",
+      "delay_ms": 90,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_1294|2.8MB/s|A004-260618 [1bc00c69aeac]",
-      "delay_ms": 222,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸US_599|2.6MB/s|A004-260618 [2975c17fa6c6]",
-      "delay_ms": 236,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2174437925",
-      "delay_ms": 250,
-      "type": "ss"
-    },
-    {
-      "name": "US美国(mibei77.com 米贝节点分享)-2",
-      "delay_ms": 260,
-      "type": "ss"
-    },
-    {
-      "name": "美国(yudou99.com 玉豆分享)-23",
-      "delay_ms": 260,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸US_1418|1.3MB/s|F003-260618 [3dc35d4f43c3]",
-      "delay_ms": 276,
+      "name": "🇺🇸[www.v2nodes.com] ss-US-1612...",
+      "delay_ms": 95,
       "type": "ss"
     }
   ]
