@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8760,
-    "LastAnalyzed": "2026-12-25T22:17:49.404868+00:00",
-    "AnalysisCount": 97,
+    "TotalNodes": 8557,
+    "LastAnalyzed": "2026-12-26T03:44:45.5848153+00:00",
+    "AnalysisCount": 98,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 10,
-    "LastAnalyzed": "2026-12-25T22:17:49.277138+00:00",
-    "AnalysisCount": 82,
+    "TotalNodes": 20,
+    "LastAnalyzed": "2026-12-26T03:44:46.035176+00:00",
+    "AnalysisCount": 83,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -94,8 +94,8 @@
       "sub.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-25T22:17:49.3981453+00:00",
-    "AnalysisCount": 65,
+    "LastAnalyzed": "2026-12-26T03:44:45.5847995+00:00",
+    "AnalysisCount": 66,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -103,8 +103,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-24T04:00:11.8440587+00:00",
-    "AnalysisCount": 8,
+    "LastAnalyzed": "2026-12-26T03:44:46.257015+00:00",
+    "AnalysisCount": 9,
     "IsReliable": false
   },
   "free-proxy-nodes/free-nodes": {
@@ -112,8 +112,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-22T04:46:23.4141601+00:00",
-    "AnalysisCount": 5,
+    "LastAnalyzed": "2026-12-26T03:44:46.2757628+00:00",
+    "AnalysisCount": 6,
     "IsReliable": false
   },
   "skka3134/Free-servers": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-25T22:17:50.1119209+00:00",
-    "AnalysisCount": 46,
+    "LastAnalyzed": "2026-12-26T03:44:46.3371816+00:00",
+    "AnalysisCount": 47,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -385,9 +385,9 @@
       "8EB",
       "9PB"
     ],
-    "TotalNodes": 327,
-    "LastAnalyzed": "2026-12-24T22:19:42.1224747+00:00",
-    "AnalysisCount": 21,
+    "TotalNodes": 318,
+    "LastAnalyzed": "2026-12-25T22:17:50.157321+00:00",
+    "AnalysisCount": 22,
     "IsReliable": true
   },
   "rtwo2/FastNodes": {
@@ -527,9 +527,9 @@
       "sub/vless.txt",
       "sub/vmess.txt"
     ],
-    "TotalNodes": 963,
-    "LastAnalyzed": "2026-12-25T22:17:49.6030736+00:00",
-    "AnalysisCount": 40,
+    "TotalNodes": 40,
+    "LastAnalyzed": "2026-12-26T03:44:45.5847904+00:00",
+    "AnalysisCount": 41,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -590,8 +590,8 @@
       "output/clash.yaml"
     ],
     "TotalNodes": 1990,
-    "LastAnalyzed": "2026-12-25T22:17:49.9848435+00:00",
-    "AnalysisCount": 51,
+    "LastAnalyzed": "2026-12-26T03:44:45.5848222+00:00",
+    "AnalysisCount": 52,
     "IsReliable": true
   },
   "chenzhihan1751-cyber/node-sub-zixf": {
@@ -768,8 +768,8 @@
       "top100_sub.txt"
     ],
     "TotalNodes": 100,
-    "LastAnalyzed": "2026-12-25T22:17:49.3139702+00:00",
-    "AnalysisCount": 6,
+    "LastAnalyzed": "2026-12-26T03:44:45.9790757+00:00",
+    "AnalysisCount": 7,
     "IsReliable": true
   },
   "Elmoshy/aenet-subs": {
