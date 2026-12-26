@@ -1,69 +1,68 @@
 {
-  "generated_at": "2026-12-26T03:44:54Z",
+  "generated_at": "2026-12-26T12:05:44Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 4144,
-  "working": 940,
-  "failed": 3204,
+  "total": 6488,
+  "working": 2701,
+  "failed": 3787,
   "by_type": {
-    "ss": 414,
-    "vmess": 437,
-    "vless": 63,
-    "hy2": 20,
-    "trojan": 4,
-    "ssr": 1,
-    "tuic": 1
+    "vmess": 766,
+    "trojan": 14,
+    "ss": 1849,
+    "tuic": 4,
+    "vless": 51,
+    "hy2": 17
   },
   "fastest": [
     {
-      "name": "shadowsocks-2175252799",
-      "delay_ms": 67,
+      "name": "🇺🇸US_714|1.6MB/s|F003-260618 [71c181ef5d8a]",
+      "delay_ms": 181,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2216957323",
-      "delay_ms": 76,
+      "name": "🇺🇸US_688|1.5MB/s|F003-260618 [100115db3c87]",
+      "delay_ms": 200,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2217883995",
-      "delay_ms": 77,
+      "name": "🇺🇸US_187|1.7MB/s|A001-260618 [363f459d8a80]",
+      "delay_ms": 216,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2174437932",
-      "delay_ms": 78,
+      "name": "🇺🇸US_18|3.3MB/s|M003-260806 [0164a564dc97]",
+      "delay_ms": 219,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2179486782",
-      "delay_ms": 78,
+      "name": "🇺🇸US_1294|2.8MB/s|A004-260618 [1bc00c69aeac]",
+      "delay_ms": 222,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2186688405",
-      "delay_ms": 79,
+      "name": "🇺🇸US_599|2.6MB/s|A004-260618 [2975c17fa6c6]",
+      "delay_ms": 236,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2179486757",
-      "delay_ms": 85,
+      "name": "shadowsocks-2174437925",
+      "delay_ms": 250,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252718",
-      "delay_ms": 93,
+      "name": "US美国(mibei77.com 米贝节点分享)-2",
+      "delay_ms": 260,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2181825004",
-      "delay_ms": 98,
+      "name": "美国(yudou99.com 玉豆分享)-23",
+      "delay_ms": 260,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2179486711",
-      "delay_ms": 99,
+      "name": "🇺🇸US_1418|1.3MB/s|F003-260618 [3dc35d4f43c3]",
+      "delay_ms": 276,
       "type": "ss"
     }
   ]
