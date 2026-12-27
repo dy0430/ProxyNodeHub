@@ -1,70 +1,69 @@
 {
-  "generated_at": "2026-12-26T21:12:47Z",
+  "generated_at": "2026-12-27T03:18:01Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 5930,
-  "working": 1756,
-  "failed": 4174,
+  "total": 2656,
+  "working": 159,
+  "failed": 2497,
   "by_type": {
-    "vless": 52,
-    "vmess": 677,
-    "trojan": 55,
-    "ss": 952,
-    "hy2": 18,
-    "tuic": 1,
+    "vmess": 77,
+    "vless": 25,
+    "trojan": 9,
+    "ss": 42,
+    "hy2": 5,
     "ssr": 1
   },
   "fastest": [
     {
-      "name": "@V2rayNPVTConfig-19",
-      "delay_ms": 48,
+      "name": "@filembad-34",
+      "delay_ms": 110,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸US-198.98.53.130-0206",
+      "delay_ms": 117,
+      "type": "ss"
+    },
+    {
+      "name": "@hi_proxy_iran",
+      "delay_ms": 126,
+      "type": "ss"
+    },
+    {
+      "name": "@V2rayNPVTConfig-10",
+      "delay_ms": 137,
       "type": "vmess"
     },
     {
-      "name": "node-3352",
-      "delay_ms": 72,
+      "name": "🇺🇸US-138.197.89.234-0489",
+      "delay_ms": 139,
+      "type": "ss"
+    },
+    {
+      "name": "@V2rayNPVTConfig-7",
+      "delay_ms": 140,
       "type": "vmess"
     },
     {
-      "name": "🇺🇸 SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080",
-      "delay_ms": 76,
-      "type": "ssr"
-    },
-    {
-      "name": "shadowsocks-2174437891",
-      "delay_ms": 77,
+      "name": "🇨🇦226624",
+      "delay_ms": 142,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2185170288",
-      "delay_ms": 78,
-      "type": "ss"
-    },
-    {
-      "name": "node-3579",
-      "delay_ms": 81,
+      "name": "node-1061",
+      "delay_ms": 144,
       "type": "vmess"
     },
     {
-      "name": "node-3308",
-      "delay_ms": 82,
+      "name": "node-1079",
+      "delay_ms": 144,
       "type": "vmess"
     },
     {
-      "name": "CA 🇨🇦 | @Raydikalx | 9BE4EA",
-      "delay_ms": 88,
-      "type": "ss"
-    },
-    {
-      "name": "hamedp71::🏴‍☠️-28",
-      "delay_ms": 90,
-      "type": "ss"
-    },
-    {
-      "name": "🇺🇸[www.v2nodes.com] ss-US-1612...",
-      "delay_ms": 95,
-      "type": "ss"
+      "name": "🇺🇸-33",
+      "delay_ms": 145,
+      "type": "vmess"
     }
   ]
 }

@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8540,
-    "LastAnalyzed": "2026-12-26T21:12:36.1577014+00:00",
-    "AnalysisCount": 100,
+    "TotalNodes": 8872,
+    "LastAnalyzed": "2026-12-27T03:17:50.3908223+00:00",
+    "AnalysisCount": 101,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 18,
-    "LastAnalyzed": "2026-12-26T21:12:35.9579964+00:00",
-    "AnalysisCount": 85,
+    "TotalNodes": 20,
+    "LastAnalyzed": "2026-12-27T03:17:50.2619473+00:00",
+    "AnalysisCount": 86,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -82,9 +82,9 @@
     "KnownSubPaths": [
       "nodes.txt"
     ],
-    "TotalNodes": 5,
-    "LastAnalyzed": "2026-12-26T21:12:36.5214765+00:00",
-    "AnalysisCount": 24,
+    "TotalNodes": 3,
+    "LastAnalyzed": "2026-12-27T03:17:51.5649061+00:00",
+    "AnalysisCount": 25,
     "IsReliable": true
   },
   "Andrejewild/bypass-whitelist-vpn": {
@@ -94,8 +94,8 @@
       "sub.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-26T21:12:36.1153223+00:00",
-    "AnalysisCount": 68,
+    "LastAnalyzed": "2026-12-27T03:17:50.8035647+00:00",
+    "AnalysisCount": 69,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-26T21:12:36.431022+00:00",
-    "AnalysisCount": 48,
+    "LastAnalyzed": "2026-12-27T03:17:51.5199202+00:00",
+    "AnalysisCount": 49,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -266,8 +266,8 @@
       "2025/8/clash.yaml"
     ],
     "TotalNodes": 169,
-    "LastAnalyzed": "2026-12-21T03:00:18.7075872+00:00",
-    "AnalysisCount": 7,
+    "LastAnalyzed": "2026-12-27T03:17:51.6650034+00:00",
+    "AnalysisCount": 8,
     "IsReliable": true
   },
   "nodesfree/nodesfree.github.io": {
@@ -275,8 +275,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-05T05:04:14.1213003+00:00",
-    "AnalysisCount": 5,
+    "LastAnalyzed": "2026-12-27T03:17:51.8187223+00:00",
+    "AnalysisCount": 6,
     "IsReliable": false
   },
   "TG-NAV/nodeshare": {
@@ -284,8 +284,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-23T03:57:17.7866606+00:00",
-    "AnalysisCount": 10,
+    "LastAnalyzed": "2026-12-27T03:17:50.4057113+00:00",
+    "AnalysisCount": 11,
     "IsReliable": false
   },
   "nodesradar/nodesradar-tr": {
@@ -351,8 +351,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-20T16:30:08.4934937+00:00",
-    "AnalysisCount": 10,
+    "LastAnalyzed": "2026-12-27T03:17:51.1295148+00:00",
+    "AnalysisCount": 11,
     "IsReliable": false
   },
   "Billow001/free-nodes-sub": {
@@ -767,10 +767,10 @@
     "KnownSubPaths": [
       "top100_sub.txt"
     ],
-    "TotalNodes": 100,
-    "LastAnalyzed": "2026-12-26T03:44:45.9790757+00:00",
-    "AnalysisCount": 7,
-    "IsReliable": true
+    "TotalNodes": 0,
+    "LastAnalyzed": "2026-12-27T03:17:50.3390003+00:00",
+    "AnalysisCount": 8,
+    "IsReliable": false
   },
   "Elmoshy/aenet-subs": {
     "FullName": "Elmoshy/aenet-subs",
