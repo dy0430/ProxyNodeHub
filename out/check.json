@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-27T12:19:23Z",
+  "generated_at": "2026-12-27T21:41:20Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 4812,
-  "working": 2650,
-  "failed": 2162,
+  "total": 7154,
+  "working": 1869,
+  "failed": 5285,
   "by_type": {
-    "ss": 1884,
-    "vless": 31,
-    "vmess": 719,
-    "tuic": 2,
-    "trojan": 3,
-    "hy2": 11
+    "ss": 1147,
+    "vmess": 618,
+    "vless": 63,
+    "trojan": 27,
+    "hy2": 13,
+    "tuic": 1
   },
   "fastest": [
     {
-      "name": "🇺🇸US_1294|2.8MB/s|A004-260618 [1bc00c69aeac]",
-      "delay_ms": 143,
+      "name": "🇺🇸 654 - US - SS/AEAD - 19999",
+      "delay_ms": 289,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_981|5.0MB/s|A004-260618 [428d15b3557b]",
-      "delay_ms": 143,
+      "name": "UN - UN411 - udptoos.com",
+      "delay_ms": 291,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_19|8.2MB/s|A004-260618 [08450401f61d]",
-      "delay_ms": 153,
+      "name": "UN - UN412 - udptoos.com",
+      "delay_ms": 291,
       "type": "ss"
     },
     {
-      "name": "node-637",
-      "delay_ms": 156,
+      "name": "UN - UN458 - udptoos.com",
+      "delay_ms": 291,
+      "type": "ss"
+    },
+    {
+      "name": "UN - UN440 - udptoos.com",
+      "delay_ms": 293,
+      "type": "ss"
+    },
+    {
+      "name": "@V2rayNPVTConfig",
+      "delay_ms": 294,
       "type": "vmess"
     },
     {
-      "name": "US美国(mibei77.com 米贝节点分享)-2",
-      "delay_ms": 159,
+      "name": "UN - UN460 - udptoos.com",
+      "delay_ms": 297,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_991|2.2MB/s|A004-260618 [5434014509e9]",
-      "delay_ms": 159,
+      "name": "UN - UN529 - udptoos.com",
+      "delay_ms": 299,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_693|2.8MB/s|F003-260618 [386c90a2361e]",
-      "delay_ms": 160,
+      "name": "🔥Join+Telegram:@Farah_VPN🟣-74",
+      "delay_ms": 299,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_874|2.4MB/s|A004-260618 [1e9de03af195]",
-      "delay_ms": 160,
+      "name": "US 🇺🇸 | @Raydikalx | 079115",
+      "delay_ms": 300,
       "type": "ss"
-    },
-    {
-      "name": "node-601",
-      "delay_ms": 163,
-      "type": "vmess"
-    },
-    {
-      "name": "node-471",
-      "delay_ms": 164,
-      "type": "vmess"
     }
   ]
 }
