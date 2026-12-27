@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-27T03:18:01Z",
+  "generated_at": "2026-12-27T12:19:23Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 2656,
-  "working": 159,
-  "failed": 2497,
+  "total": 4812,
+  "working": 2650,
+  "failed": 2162,
   "by_type": {
-    "vmess": 77,
-    "vless": 25,
-    "trojan": 9,
-    "ss": 42,
-    "hy2": 5,
-    "ssr": 1
+    "ss": 1884,
+    "vless": 31,
+    "vmess": 719,
+    "tuic": 2,
+    "trojan": 3,
+    "hy2": 11
   },
   "fastest": [
     {
-      "name": "@filembad-34",
-      "delay_ms": 110,
+      "name": "🇺🇸US_1294|2.8MB/s|A004-260618 [1bc00c69aeac]",
+      "delay_ms": 143,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US-198.98.53.130-0206",
-      "delay_ms": 117,
+      "name": "🇺🇸US_981|5.0MB/s|A004-260618 [428d15b3557b]",
+      "delay_ms": 143,
       "type": "ss"
     },
     {
-      "name": "@hi_proxy_iran",
-      "delay_ms": 126,
+      "name": "🇺🇸US_19|8.2MB/s|A004-260618 [08450401f61d]",
+      "delay_ms": 153,
       "type": "ss"
     },
     {
-      "name": "@V2rayNPVTConfig-10",
-      "delay_ms": 137,
+      "name": "node-637",
+      "delay_ms": 156,
       "type": "vmess"
     },
     {
-      "name": "🇺🇸US-138.197.89.234-0489",
-      "delay_ms": 139,
+      "name": "US美国(mibei77.com 米贝节点分享)-2",
+      "delay_ms": 159,
       "type": "ss"
     },
     {
-      "name": "@V2rayNPVTConfig-7",
-      "delay_ms": 140,
-      "type": "vmess"
-    },
-    {
-      "name": "🇨🇦226624",
-      "delay_ms": 142,
+      "name": "🇺🇸US_991|2.2MB/s|A004-260618 [5434014509e9]",
+      "delay_ms": 159,
       "type": "ss"
     },
     {
-      "name": "node-1061",
-      "delay_ms": 144,
+      "name": "🇺🇸US_693|2.8MB/s|F003-260618 [386c90a2361e]",
+      "delay_ms": 160,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸US_874|2.4MB/s|A004-260618 [1e9de03af195]",
+      "delay_ms": 160,
+      "type": "ss"
+    },
+    {
+      "name": "node-601",
+      "delay_ms": 163,
       "type": "vmess"
     },
     {
-      "name": "node-1079",
-      "delay_ms": 144,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸-33",
-      "delay_ms": 145,
+      "name": "node-471",
+      "delay_ms": 164,
       "type": "vmess"
     }
   ]
