@@ -24,9 +24,9 @@
       "subscriptions/mix-base64.txt",
       "subscriptions/mix-normal.txt"
     ],
-    "TotalNodes": 8900,
-    "LastAnalyzed": "2026-12-27T21:41:10.3552424+00:00",
-    "AnalysisCount": 103,
+    "TotalNodes": 8561,
+    "LastAnalyzed": "2026-12-28T03:49:27.1222603+00:00",
+    "AnalysisCount": 104,
     "IsReliable": true
   },
   "chengaopan/AutoMergePublicNodes": {
@@ -63,8 +63,8 @@
       "sub"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-27T21:41:10.6199269+00:00",
-    "AnalysisCount": 88,
+    "LastAnalyzed": "2026-12-28T03:49:27.5974967+00:00",
+    "AnalysisCount": 89,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -103,8 +103,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-26T03:44:46.257015+00:00",
-    "AnalysisCount": 9,
+    "LastAnalyzed": "2026-12-28T03:49:28.1396392+00:00",
+    "AnalysisCount": 10,
     "IsReliable": false
   },
   "free-proxy-nodes/free-nodes": {
@@ -112,8 +112,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-26T03:44:46.2757628+00:00",
-    "AnalysisCount": 6,
+    "LastAnalyzed": "2026-12-28T03:49:28.7268494+00:00",
+    "AnalysisCount": 7,
     "IsReliable": false
   },
   "skka3134/Free-servers": {
@@ -351,8 +351,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-27T03:17:51.1295148+00:00",
-    "AnalysisCount": 11,
+    "LastAnalyzed": "2026-12-28T03:49:28.0237803+00:00",
+    "AnalysisCount": 12,
     "IsReliable": false
   },
   "Billow001/free-nodes-sub": {
@@ -527,9 +527,9 @@
       "clients/clash.yaml",
       "sub/all.base64.txt"
     ],
-    "TotalNodes": 40,
-    "LastAnalyzed": "2026-12-27T21:41:10.4178783+00:00",
-    "AnalysisCount": 45,
+    "TotalNodes": 1429,
+    "LastAnalyzed": "2026-12-28T03:49:27.1271573+00:00",
+    "AnalysisCount": 46,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -589,9 +589,9 @@
       "output/v2ray-base64.txt",
       "output/clash.yaml"
     ],
-    "TotalNodes": 1996,
-    "LastAnalyzed": "2026-12-27T21:41:10.3597055+00:00",
-    "AnalysisCount": 56,
+    "TotalNodes": 1994,
+    "LastAnalyzed": "2026-12-28T03:49:27.8755103+00:00",
+    "AnalysisCount": 57,
     "IsReliable": true
   },
   "chenzhihan1751-cyber/node-sub-zixf": {
@@ -789,8 +789,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-21T03:00:18.9646271+00:00",
-    "AnalysisCount": 2,
+    "LastAnalyzed": "2026-12-28T03:49:27.8300467+00:00",
+    "AnalysisCount": 3,
     "IsReliable": false
   },
   "kottregrossmeyer-lab/one-click-vps-deploy": {
@@ -857,5 +857,28 @@
     "LastAnalyzed": "2026-12-25T03:47:20.2476581+00:00",
     "AnalysisCount": 1,
     "IsReliable": false
+  },
+  "tristan-deng/v2rayNodesSelected": {
+    "FullName": "tristan-deng/v2rayNodesSelected",
+    "Category": 0,
+    "KnownSubPaths": [
+      "MyNodes.txt"
+    ],
+    "TotalNodes": 115,
+    "LastAnalyzed": "2026-12-28T03:49:26.9313176+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": true
+  },
+  "wenxig/free-nodes-sub": {
+    "FullName": "wenxig/free-nodes-sub",
+    "Category": 0,
+    "KnownSubPaths": [
+      "data/sub.txt",
+      "data/sub.yaml"
+    ],
+    "TotalNodes": 25,
+    "LastAnalyzed": "2026-12-28T03:49:26.8989836+00:00",
+    "AnalysisCount": 1,
+    "IsReliable": true
   }
 }
