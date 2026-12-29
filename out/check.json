@@ -1,68 +1,67 @@
 {
-  "generated_at": "2026-12-28T03:49:37Z",
+  "generated_at": "2026-12-29T01:22:20Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 4892,
-  "working": 1623,
-  "failed": 3269,
+  "total": 8606,
+  "working": 2548,
+  "failed": 6058,
   "by_type": {
-    "vmess": 1095,
-    "vless": 59,
-    "trojan": 17,
-    "hy2": 20,
-    "ss": 431,
-    "tuic": 1
+    "vmess": 1293,
+    "ss": 1188,
+    "vless": 48,
+    "trojan": 13,
+    "hy2": 6
   },
   "fastest": [
     {
-      "name": "🇺🇸-20",
-      "delay_ms": 192,
-      "type": "vmess"
-    },
-    {
-      "name": "@VPsave-20",
-      "delay_ms": 224,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸-16",
-      "delay_ms": 225,
-      "type": "vmess"
-    },
-    {
-      "name": "shadowsocks-2181825020",
-      "delay_ms": 245,
+      "name": "US-365",
+      "delay_ms": 206,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2217880061",
-      "delay_ms": 257,
+      "name": "US-361",
+      "delay_ms": 207,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2233461847",
-      "delay_ms": 257,
+      "name": "US-371",
+      "delay_ms": 207,
       "type": "ss"
     },
     {
-      "name": "🇺🇸-19",
-      "delay_ms": 259,
-      "type": "vmess"
-    },
-    {
-      "name": "shadowsocks-2217879076",
-      "delay_ms": 260,
+      "name": "US-388",
+      "delay_ms": 207,
       "type": "ss"
     },
     {
-      "name": "node-1598",
-      "delay_ms": 268,
-      "type": "vmess"
+      "name": "US-363",
+      "delay_ms": 214,
+      "type": "ss"
     },
     {
-      "name": "shadowsocks-2233461746",
-      "delay_ms": 284,
+      "name": "US-322",
+      "delay_ms": 221,
+      "type": "ss"
+    },
+    {
+      "name": "US-631",
+      "delay_ms": 234,
+      "type": "ss"
+    },
+    {
+      "name": "US-753",
+      "delay_ms": 258,
+      "type": "ss"
+    },
+    {
+      "name": "US-425",
+      "delay_ms": 263,
+      "type": "ss"
+    },
+    {
+      "name": "US-430",
+      "delay_ms": 266,
       "type": "ss"
     }
   ]
