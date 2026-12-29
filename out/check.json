@@ -1,70 +1,11 @@
 {
-  "generated_at": "2026-12-29T14:11:56Z",
+  "generated_at": "2026-12-29T22:56:34Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 6055,
-  "working": 1228,
-  "failed": 4827,
-  "by_type": {
-    "ss": 689,
-    "vmess": 470,
-    "vless": 29,
-    "trojan": 28,
-    "hy2": 8,
-    "tuic": 3,
-    "ssr": 1
-  },
-  "fastest": [
-    {
-      "name": "🇺🇸-26",
-      "delay_ms": 139,
-      "type": "ss"
-    },
-    {
-      "name": "US",
-      "delay_ms": 163,
-      "type": "ss"
-    },
-    {
-      "name": "تو-2",
-      "delay_ms": 184,
-      "type": "ss"
-    },
-    {
-      "name": "14157@proxy_online_net",
-      "delay_ms": 215,
-      "type": "vmess"
-    },
-    {
-      "name": "⚡ b2n.ir/v2ray-configs | 591",
-      "delay_ms": 236,
-      "type": "ss"
-    },
-    {
-      "name": "node-12144",
-      "delay_ms": 252,
-      "type": "vmess"
-    },
-    {
-      "name": "未知 SS-554 | free-nodes",
-      "delay_ms": 257,
-      "type": "ss"
-    },
-    {
-      "name": "hamedp71::🇺🇸-2",
-      "delay_ms": 267,
-      "type": "ss"
-    },
-    {
-      "name": "🔥Join+Telegram:@Farah_VPN🟣-55",
-      "delay_ms": 268,
-      "type": "ss"
-    },
-    {
-      "name": "未知 SS-461 | free-nodes",
-      "delay_ms": 269,
-      "type": "ss"
-    }
-  ]
+  "total": 18,
+  "working": 0,
+  "failed": 18,
+  "by_type": {},
+  "fastest": []
 }
