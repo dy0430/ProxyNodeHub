@@ -1,67 +1,69 @@
 {
-  "generated_at": "2026-12-29T01:22:20Z",
+  "generated_at": "2026-12-29T14:11:56Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 8606,
-  "working": 2548,
-  "failed": 6058,
+  "total": 6055,
+  "working": 1228,
+  "failed": 4827,
   "by_type": {
-    "vmess": 1293,
-    "ss": 1188,
-    "vless": 48,
-    "trojan": 13,
-    "hy2": 6
+    "ss": 689,
+    "vmess": 470,
+    "vless": 29,
+    "trojan": 28,
+    "hy2": 8,
+    "tuic": 3,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "US-365",
-      "delay_ms": 206,
+      "name": "🇺🇸-26",
+      "delay_ms": 139,
       "type": "ss"
     },
     {
-      "name": "US-361",
-      "delay_ms": 207,
+      "name": "US",
+      "delay_ms": 163,
       "type": "ss"
     },
     {
-      "name": "US-371",
-      "delay_ms": 207,
+      "name": "تو-2",
+      "delay_ms": 184,
       "type": "ss"
     },
     {
-      "name": "US-388",
-      "delay_ms": 207,
+      "name": "14157@proxy_online_net",
+      "delay_ms": 215,
+      "type": "vmess"
+    },
+    {
+      "name": "⚡ b2n.ir/v2ray-configs | 591",
+      "delay_ms": 236,
       "type": "ss"
     },
     {
-      "name": "US-363",
-      "delay_ms": 214,
+      "name": "node-12144",
+      "delay_ms": 252,
+      "type": "vmess"
+    },
+    {
+      "name": "未知 SS-554 | free-nodes",
+      "delay_ms": 257,
       "type": "ss"
     },
     {
-      "name": "US-322",
-      "delay_ms": 221,
+      "name": "hamedp71::🇺🇸-2",
+      "delay_ms": 267,
       "type": "ss"
     },
     {
-      "name": "US-631",
-      "delay_ms": 234,
+      "name": "🔥Join+Telegram:@Farah_VPN🟣-55",
+      "delay_ms": 268,
       "type": "ss"
     },
     {
-      "name": "US-753",
-      "delay_ms": 258,
-      "type": "ss"
-    },
-    {
-      "name": "US-425",
-      "delay_ms": 263,
-      "type": "ss"
-    },
-    {
-      "name": "US-430",
-      "delay_ms": 266,
+      "name": "未知 SS-461 | free-nodes",
+      "delay_ms": 269,
       "type": "ss"
     }
   ]
