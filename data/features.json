@@ -176,8 +176,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-29T22:56:29.8629886+00:00",
-    "AnalysisCount": 52,
+    "LastAnalyzed": "2026-12-30T23:04:39.1199173+00:00",
+    "AnalysisCount": 53,
     "IsReliable": false
   },
   "nodesradar/nodesradar-my": {
@@ -185,8 +185,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-29T22:56:29.8629996+00:00",
-    "AnalysisCount": 52,
+    "LastAnalyzed": "2026-12-30T23:04:39.1441827+00:00",
+    "AnalysisCount": 53,
     "IsReliable": false
   },
   "nodesradar/nodesradar-id": {
@@ -194,8 +194,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-29T22:56:29.8630081+00:00",
-    "AnalysisCount": 50,
+    "LastAnalyzed": "2026-12-30T23:04:39.1318749+00:00",
+    "AnalysisCount": 51,
     "IsReliable": false
   },
   "nodesradar/nodesradar-vi": {
@@ -203,8 +203,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-29T22:56:30.2750738+00:00",
-    "AnalysisCount": 47,
+    "LastAnalyzed": "2026-12-30T23:04:39.5534638+00:00",
+    "AnalysisCount": 48,
     "IsReliable": false
   },
   "nodesradar/nodesradar-ar": {
@@ -212,8 +212,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-29T22:56:30.6882696+00:00",
-    "AnalysisCount": 35,
+    "LastAnalyzed": "2026-12-30T23:04:39.6965825+00:00",
+    "AnalysisCount": 36,
     "IsReliable": false
   },
   "nodesradar/nodesradar-ur": {
@@ -221,8 +221,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-29T22:56:30.7091659+00:00",
-    "AnalysisCount": 37,
+    "LastAnalyzed": "2026-12-30T23:04:39.6736772+00:00",
+    "AnalysisCount": 38,
     "IsReliable": false
   },
   "zhangdunlong/free-v2ray-nodes": {
@@ -293,8 +293,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-29T22:56:30.6810764+00:00",
-    "AnalysisCount": 26,
+    "LastAnalyzed": "2026-12-30T23:04:39.7832209+00:00",
+    "AnalysisCount": 27,
     "IsReliable": false
   },
   "nodesradar/nodesradar-fa": {
@@ -302,8 +302,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-29T22:56:31.344707+00:00",
-    "AnalysisCount": 2,
+    "LastAnalyzed": "2026-12-30T23:04:40.2237138+00:00",
+    "AnalysisCount": 3,
     "IsReliable": false
   },
   "nodesradar/nodesradar-ru": {
@@ -311,8 +311,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-29T22:56:31.1992379+00:00",
-    "AnalysisCount": 17,
+    "LastAnalyzed": "2026-12-30T23:04:40.1070055+00:00",
+    "AnalysisCount": 18,
     "IsReliable": false
   },
   "miladtahanian/Config-Collector": {
@@ -876,9 +876,9 @@
       "data/sub.txt",
       "data/sub.yaml"
     ],
-    "TotalNodes": 22,
-    "LastAnalyzed": "2026-12-29T14:11:47.0816606+00:00",
-    "AnalysisCount": 3,
+    "TotalNodes": 20,
+    "LastAnalyzed": "2026-12-30T23:04:39.0958576+00:00",
+    "AnalysisCount": 4,
     "IsReliable": true
   },
   "lumia-1270/proxy-subscription": {

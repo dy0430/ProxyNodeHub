@@ -1,69 +1,64 @@
 {
-  "generated_at": "2026-12-30T13:21:57Z",
+  "generated_at": "2026-12-30T23:04:47Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 2547,
-  "working": 260,
-  "failed": 2287,
+  "total": 18,
+  "working": 10,
+  "failed": 8,
   "by_type": {
-    "ss": 114,
-    "vmess": 123,
-    "vless": 16,
-    "trojan": 4,
-    "hy2": 2,
-    "ssr": 1
+    "ss": 10
   },
   "fastest": [
     {
-      "name": "US-2",
-      "delay_ms": 98,
+      "name": "DE SS-13 | free-nodes",
+      "delay_ms": 205,
       "type": "ss"
     },
     {
-      "name": "US-02",
-      "delay_ms": 108,
+      "name": "DE SS-11 | free-nodes",
+      "delay_ms": 206,
       "type": "ss"
     },
     {
-      "name": "🇺🇸-21",
-      "delay_ms": 114,
-      "type": "vmess"
-    },
-    {
-      "name": "🇺🇸US-198.98.53.130-0062",
-      "delay_ms": 122,
+      "name": "DE SS-15 | free-nodes",
+      "delay_ms": 206,
       "type": "ss"
     },
     {
-      "name": "CA-36",
-      "delay_ms": 126,
+      "name": "DE SS-08 | free-nodes",
+      "delay_ms": 207,
       "type": "ss"
     },
     {
-      "name": "CA-23",
-      "delay_ms": 127,
+      "name": "DE SS-10 | free-nodes",
+      "delay_ms": 210,
       "type": "ss"
     },
     {
-      "name": "⚡-16",
-      "delay_ms": 140,
+      "name": "DE SS-07 | free-nodes",
+      "delay_ms": 211,
       "type": "ss"
     },
     {
-      "name": "@VPsave-6",
-      "delay_ms": 144,
+      "name": "DE SS-09 | free-nodes",
+      "delay_ms": 212,
       "type": "ss"
     },
     {
-      "name": "@V2rayNPVTConfig-7",
-      "delay_ms": 146,
+      "name": "DE SS-14 | free-nodes",
+      "delay_ms": 212,
       "type": "ss"
     },
     {
-      "name": "node-827",
-      "delay_ms": 156,
-      "type": "vmess"
+      "name": "DE SS-06 | free-nodes",
+      "delay_ms": 213,
+      "type": "ss"
+    },
+    {
+      "name": "DE SS-12 | free-nodes",
+      "delay_ms": 213,
+      "type": "ss"
     }
   ]
 }
