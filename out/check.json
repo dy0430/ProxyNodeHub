@@ -1,68 +1,69 @@
 {
-  "generated_at": "2026-12-30T04:02:29Z",
+  "generated_at": "2026-12-30T13:21:57Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 3310,
-  "working": 397,
-  "failed": 2913,
+  "total": 2547,
+  "working": 260,
+  "failed": 2287,
   "by_type": {
-    "ss": 152,
-    "vmess": 169,
-    "trojan": 9,
-    "vless": 59,
-    "hy2": 8
+    "ss": 114,
+    "vmess": 123,
+    "vless": 16,
+    "trojan": 4,
+    "hy2": 2,
+    "ssr": 1
   },
   "fastest": [
     {
-      "name": "US-17",
-      "delay_ms": 119,
+      "name": "US-2",
+      "delay_ms": 98,
       "type": "ss"
     },
     {
-      "name": "US-11",
+      "name": "US-02",
+      "delay_ms": 108,
+      "type": "ss"
+    },
+    {
+      "name": "🇺🇸-21",
+      "delay_ms": 114,
+      "type": "vmess"
+    },
+    {
+      "name": "🇺🇸US-198.98.53.130-0062",
       "delay_ms": 122,
       "type": "ss"
     },
     {
-      "name": "US-13",
-      "delay_ms": 125,
+      "name": "CA-36",
+      "delay_ms": 126,
       "type": "ss"
     },
     {
-      "name": "US-19",
+      "name": "CA-23",
       "delay_ms": 127,
       "type": "ss"
     },
     {
-      "name": "US-24",
-      "delay_ms": 127,
+      "name": "⚡-16",
+      "delay_ms": 140,
       "type": "ss"
     },
     {
-      "name": "US-09",
-      "delay_ms": 128,
+      "name": "@VPsave-6",
+      "delay_ms": 144,
       "type": "ss"
     },
     {
-      "name": "US-06",
-      "delay_ms": 129,
+      "name": "@V2rayNPVTConfig-7",
+      "delay_ms": 146,
       "type": "ss"
     },
     {
-      "name": "US-28",
-      "delay_ms": 129,
-      "type": "ss"
-    },
-    {
-      "name": "CA-01",
-      "delay_ms": 130,
-      "type": "ss"
-    },
-    {
-      "name": "CA-27",
-      "delay_ms": 130,
-      "type": "ss"
+      "name": "node-827",
+      "delay_ms": 156,
+      "type": "vmess"
     }
   ]
 }
