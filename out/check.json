@@ -1,11 +1,68 @@
 {
-  "generated_at": "2026-12-29T22:56:34Z",
+  "generated_at": "2026-12-30T04:02:29Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 18,
-  "working": 0,
-  "failed": 18,
-  "by_type": {},
-  "fastest": []
+  "total": 3310,
+  "working": 397,
+  "failed": 2913,
+  "by_type": {
+    "ss": 152,
+    "vmess": 169,
+    "trojan": 9,
+    "vless": 59,
+    "hy2": 8
+  },
+  "fastest": [
+    {
+      "name": "US-17",
+      "delay_ms": 119,
+      "type": "ss"
+    },
+    {
+      "name": "US-11",
+      "delay_ms": 122,
+      "type": "ss"
+    },
+    {
+      "name": "US-13",
+      "delay_ms": 125,
+      "type": "ss"
+    },
+    {
+      "name": "US-19",
+      "delay_ms": 127,
+      "type": "ss"
+    },
+    {
+      "name": "US-24",
+      "delay_ms": 127,
+      "type": "ss"
+    },
+    {
+      "name": "US-09",
+      "delay_ms": 128,
+      "type": "ss"
+    },
+    {
+      "name": "US-06",
+      "delay_ms": 129,
+      "type": "ss"
+    },
+    {
+      "name": "US-28",
+      "delay_ms": 129,
+      "type": "ss"
+    },
+    {
+      "name": "CA-01",
+      "delay_ms": 130,
+      "type": "ss"
+    },
+    {
+      "name": "CA-27",
+      "delay_ms": 130,
+      "type": "ss"
+    }
+  ]
 }
