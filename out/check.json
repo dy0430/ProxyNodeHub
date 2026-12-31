@@ -1,63 +1,66 @@
 {
-  "generated_at": "2026-12-30T23:04:47Z",
+  "generated_at": "2026-12-31T04:14:02Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 18,
-  "working": 10,
-  "failed": 8,
+  "total": 2018,
+  "working": 1431,
+  "failed": 587,
   "by_type": {
-    "ss": 10
+    "ss": 369,
+    "vmess": 1037,
+    "vless": 13,
+    "trojan": 12
   },
   "fastest": [
     {
-      "name": "DE SS-13 | free-nodes",
-      "delay_ms": 205,
+      "name": "shadowsocks-2179487673",
+      "delay_ms": 36,
       "type": "ss"
     },
     {
-      "name": "DE SS-11 | free-nodes",
-      "delay_ms": 206,
+      "name": "shadowsocks-2181848216",
+      "delay_ms": 42,
       "type": "ss"
     },
     {
-      "name": "DE SS-15 | free-nodes",
-      "delay_ms": 206,
+      "name": "shadowsocks-2175252754",
+      "delay_ms": 44,
       "type": "ss"
     },
     {
-      "name": "DE SS-08 | free-nodes",
-      "delay_ms": 207,
+      "name": "US-28",
+      "delay_ms": 52,
       "type": "ss"
     },
     {
-      "name": "DE SS-10 | free-nodes",
-      "delay_ms": 210,
+      "name": "shadowsocks-2179486755",
+      "delay_ms": 53,
       "type": "ss"
     },
     {
-      "name": "DE SS-07 | free-nodes",
-      "delay_ms": 211,
+      "name": "US-VMESS-4846ms-1211",
+      "delay_ms": 54,
+      "type": "vmess"
+    },
+    {
+      "name": "node-98",
+      "delay_ms": 56,
+      "type": "vmess"
+    },
+    {
+      "name": "shadowsocks-2224576530",
+      "delay_ms": 56,
       "type": "ss"
     },
     {
-      "name": "DE SS-09 | free-nodes",
-      "delay_ms": 212,
+      "name": "shadowsocks-1959020487",
+      "delay_ms": 57,
       "type": "ss"
     },
     {
-      "name": "DE SS-14 | free-nodes",
-      "delay_ms": 212,
-      "type": "ss"
-    },
-    {
-      "name": "DE SS-06 | free-nodes",
-      "delay_ms": 213,
-      "type": "ss"
-    },
-    {
-      "name": "DE SS-12 | free-nodes",
-      "delay_ms": 213,
+      "name": "shadowsocks-2174909884",
+      "delay_ms": 57,
       "type": "ss"
     }
   ]
