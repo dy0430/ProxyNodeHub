@@ -1,66 +1,68 @@
 {
-  "generated_at": "2026-12-31T04:14:02Z",
+  "generated_at": "2026-12-31T13:39:23Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 2018,
-  "working": 1431,
-  "failed": 587,
+  "total": 8774,
+  "working": 4214,
+  "failed": 4560,
   "by_type": {
-    "ss": 369,
-    "vmess": 1037,
-    "vless": 13,
-    "trojan": 12
+    "vmess": 1295,
+    "ss": 2883,
+    "vless": 25,
+    "trojan": 8,
+    "hy2": 1,
+    "tuic": 2
   },
   "fastest": [
     {
-      "name": "shadowsocks-2179487673",
-      "delay_ms": 36,
+      "name": "US-677",
+      "delay_ms": 190,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2181848216",
-      "delay_ms": 42,
+      "name": "US-717",
+      "delay_ms": 200,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2175252754",
-      "delay_ms": 44,
+      "name": "US-2",
+      "delay_ms": 212,
       "type": "ss"
     },
     {
-      "name": "US-28",
-      "delay_ms": 52,
+      "name": "🇺🇸US_3241|3.6MB/s|B007-260618 [c51f4e9c041d]",
+      "delay_ms": 220,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-2179486755",
-      "delay_ms": 53,
+      "name": "US-24",
+      "delay_ms": 227,
       "type": "ss"
     },
     {
-      "name": "US-VMESS-4846ms-1211",
-      "delay_ms": 54,
+      "name": "🇺🇸US_88|3.8MB/s|B007-260618 [ba614aa7dc56]",
+      "delay_ms": 227,
+      "type": "ss"
+    },
+    {
+      "name": "US-13",
+      "delay_ms": 228,
+      "type": "ss"
+    },
+    {
+      "name": "node-257",
+      "delay_ms": 228,
       "type": "vmess"
     },
     {
-      "name": "node-98",
-      "delay_ms": 56,
-      "type": "vmess"
-    },
-    {
-      "name": "shadowsocks-2224576530",
-      "delay_ms": 56,
+      "name": "US-52",
+      "delay_ms": 251,
       "type": "ss"
     },
     {
-      "name": "shadowsocks-1959020487",
-      "delay_ms": 57,
-      "type": "ss"
-    },
-    {
-      "name": "shadowsocks-2174909884",
-      "delay_ms": 57,
+      "name": "US-100",
+      "delay_ms": 252,
       "type": "ss"
     }
   ]
