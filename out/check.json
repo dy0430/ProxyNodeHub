@@ -1,66 +1,67 @@
 {
-  "generated_at": "2027-01-01T04:32:46Z",
+  "generated_at": "2027-01-01T14:08:36Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 1122,
-  "working": 200,
-  "failed": 922,
+  "total": 6811,
+  "working": 3211,
+  "failed": 3600,
   "by_type": {
-    "vless": 5,
-    "vmess": 100,
-    "ss": 92,
-    "trojan": 3
+    "ss": 2056,
+    "vless": 31,
+    "vmess": 1084,
+    "hy2": 9,
+    "trojan": 31
   },
   "fastest": [
     {
-      "name": "ZZ-ss-172ms",
-      "delay_ms": 37,
+      "name": "US-25",
+      "delay_ms": 120,
       "type": "ss"
     },
     {
-      "name": "🇺🇸 US | 15.204.247.244 | 273ms",
-      "delay_ms": 39,
+      "name": "175 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 139,
       "type": "ss"
     },
     {
-      "name": "ZZ-ss-236ms",
-      "delay_ms": 40,
+      "name": "node-8747",
+      "delay_ms": 144,
+      "type": "vmess"
+    },
+    {
+      "name": "🇺🇸 437 - US - SS/AEAD - 19999",
+      "delay_ms": 145,
       "type": "ss"
     },
     {
-      "name": "ZZ-ss-179ms",
-      "delay_ms": 42,
+      "name": "node-8623",
+      "delay_ms": 146,
+      "type": "vmess"
+    },
+    {
+      "name": "16 | CA | 132.0Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 148,
       "type": "ss"
     },
     {
-      "name": "ZZ-ss-166ms",
-      "delay_ms": 44,
+      "name": "node-8601",
+      "delay_ms": 148,
+      "type": "vmess"
+    },
+    {
+      "name": "node-8751",
+      "delay_ms": 148,
+      "type": "vmess"
+    },
+    {
+      "name": "09 | CA | 139.9Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 150,
       "type": "ss"
     },
     {
-      "name": "ZZ-ss-161ms",
-      "delay_ms": 46,
-      "type": "ss"
-    },
-    {
-      "name": "US-ss-172ms",
-      "delay_ms": 50,
-      "type": "ss"
-    },
-    {
-      "name": "ZZ-ss-171ms",
-      "delay_ms": 50,
-      "type": "ss"
-    },
-    {
-      "name": "ZZ-ss-202ms",
-      "delay_ms": 56,
-      "type": "ss"
-    },
-    {
-      "name": "US-ss-203ms",
-      "delay_ms": 58,
+      "name": "179 | CA | 0.4Mbps | YT✓ GPT✓ | ss",
+      "delay_ms": 152,
       "type": "ss"
     }
   ]
