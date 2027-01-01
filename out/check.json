@@ -1,68 +1,66 @@
 {
-  "generated_at": "2026-12-31T13:39:23Z",
+  "generated_at": "2027-01-01T04:32:46Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 8774,
-  "working": 4214,
-  "failed": 4560,
+  "total": 1122,
+  "working": 200,
+  "failed": 922,
   "by_type": {
-    "vmess": 1295,
-    "ss": 2883,
-    "vless": 25,
-    "trojan": 8,
-    "hy2": 1,
-    "tuic": 2
+    "vless": 5,
+    "vmess": 100,
+    "ss": 92,
+    "trojan": 3
   },
   "fastest": [
     {
-      "name": "US-677",
-      "delay_ms": 190,
+      "name": "ZZ-ss-172ms",
+      "delay_ms": 37,
       "type": "ss"
     },
     {
-      "name": "US-717",
-      "delay_ms": 200,
+      "name": "🇺🇸 US | 15.204.247.244 | 273ms",
+      "delay_ms": 39,
       "type": "ss"
     },
     {
-      "name": "US-2",
-      "delay_ms": 212,
+      "name": "ZZ-ss-236ms",
+      "delay_ms": 40,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_3241|3.6MB/s|B007-260618 [c51f4e9c041d]",
-      "delay_ms": 220,
+      "name": "ZZ-ss-179ms",
+      "delay_ms": 42,
       "type": "ss"
     },
     {
-      "name": "US-24",
-      "delay_ms": 227,
+      "name": "ZZ-ss-166ms",
+      "delay_ms": 44,
       "type": "ss"
     },
     {
-      "name": "🇺🇸US_88|3.8MB/s|B007-260618 [ba614aa7dc56]",
-      "delay_ms": 227,
+      "name": "ZZ-ss-161ms",
+      "delay_ms": 46,
       "type": "ss"
     },
     {
-      "name": "US-13",
-      "delay_ms": 228,
+      "name": "US-ss-172ms",
+      "delay_ms": 50,
       "type": "ss"
     },
     {
-      "name": "node-257",
-      "delay_ms": 228,
-      "type": "vmess"
-    },
-    {
-      "name": "US-52",
-      "delay_ms": 251,
+      "name": "ZZ-ss-171ms",
+      "delay_ms": 50,
       "type": "ss"
     },
     {
-      "name": "US-100",
-      "delay_ms": 252,
+      "name": "ZZ-ss-202ms",
+      "delay_ms": 56,
+      "type": "ss"
+    },
+    {
+      "name": "US-ss-203ms",
+      "delay_ms": 58,
       "type": "ss"
     }
   ]

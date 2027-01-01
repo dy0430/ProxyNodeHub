@@ -9,9 +9,9 @@
       "nodes/cfmem.yaml",
       "nodes/merged.txt"
     ],
-    "TotalNodes": 5182,
-    "LastAnalyzed": "2026-12-28T15:02:41.3155043+00:00",
-    "AnalysisCount": 9,
+    "TotalNodes": 5127,
+    "LastAnalyzed": "2026-12-31T13:39:09.9743955+00:00",
+    "AnalysisCount": 10,
     "IsReliable": true
   },
   "MustafaBaqer/VestraNet-Nodes": {
@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 5,
-    "LastAnalyzed": "2026-12-31T13:39:08.859969+00:00",
-    "AnalysisCount": 96,
+    "TotalNodes": 10,
+    "LastAnalyzed": "2027-01-01T04:32:38.2781602+00:00",
+    "AnalysisCount": 97,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -94,8 +94,8 @@
       "sub.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-31T13:39:09.3221379+00:00",
-    "AnalysisCount": 79,
+    "LastAnalyzed": "2027-01-01T04:32:39.1554087+00:00",
+    "AnalysisCount": 80,
     "IsReliable": true
   },
   "VoroninaYanina/free-nodes": {
@@ -266,8 +266,8 @@
       "2025/8/clash.yaml"
     ],
     "TotalNodes": 169,
-    "LastAnalyzed": "2026-12-29T01:22:11.6476303+00:00",
-    "AnalysisCount": 9,
+    "LastAnalyzed": "2027-01-01T04:32:39.2608522+00:00",
+    "AnalysisCount": 10,
     "IsReliable": true
   },
   "nodesfree/nodesfree.github.io": {
@@ -284,8 +284,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-29T01:22:11.4051255+00:00",
-    "AnalysisCount": 12,
+    "LastAnalyzed": "2027-01-01T04:32:38.8038728+00:00",
+    "AnalysisCount": 13,
     "IsReliable": false
   },
   "nodesradar/nodesradar-tr": {
@@ -351,8 +351,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-28T03:49:28.0237803+00:00",
-    "AnalysisCount": 12,
+    "LastAnalyzed": "2027-01-01T04:32:38.2781482+00:00",
+    "AnalysisCount": 13,
     "IsReliable": false
   },
   "Billow001/free-nodes-sub": {
@@ -527,9 +527,9 @@
       "clients/clash.yaml",
       "sub/all.base64.txt"
     ],
-    "TotalNodes": 36,
-    "LastAnalyzed": "2026-12-31T13:39:09.2099758+00:00",
-    "AnalysisCount": 53,
+    "TotalNodes": 40,
+    "LastAnalyzed": "2027-01-01T04:32:38.3728251+00:00",
+    "AnalysisCount": 54,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -768,8 +768,8 @@
       "top100_sub.txt"
     ],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-31T04:13:53.5543748+00:00",
-    "AnalysisCount": 9,
+    "LastAnalyzed": "2027-01-01T04:32:38.6745012+00:00",
+    "AnalysisCount": 10,
     "IsReliable": false
   },
   "Elmoshy/aenet-subs": {
@@ -844,9 +844,9 @@
       "USA-Vless-[@BS1388].txt",
       "USA-Vless-[@BS1388]_b64.txt"
     ],
-    "TotalNodes": 620,
-    "LastAnalyzed": "2026-12-25T03:47:21.0548357+00:00",
-    "AnalysisCount": 2,
+    "TotalNodes": 747,
+    "LastAnalyzed": "2027-01-01T04:32:39.1750661+00:00",
+    "AnalysisCount": 3,
     "IsReliable": true
   },
   "freevpnssr/freevpnssr.github.io": {
@@ -916,6 +916,21 @@
     "TotalNodes": 270,
     "LastAnalyzed": "2026-12-31T13:39:08.860956+00:00",
     "AnalysisCount": 4,
+    "IsReliable": true
+  },
+  "Twiddllo/v2ray-healthcheck": {
+    "FullName": "Twiddllo/v2ray-healthcheck",
+    "Category": 0,
+    "KnownSubPaths": [
+      "configs/result.txt",
+      "configs/verified.txt",
+      "configs/cloudflare.txt",
+      "configs/quicktunnel.txt",
+      "configs/server-results.txt"
+    ],
+    "TotalNodes": 242,
+    "LastAnalyzed": "2027-01-01T04:32:38.4493812+00:00",
+    "AnalysisCount": 1,
     "IsReliable": true
   }
 }
