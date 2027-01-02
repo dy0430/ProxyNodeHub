@@ -1,66 +1,67 @@
 {
-  "generated_at": "2027-01-02T03:58:56Z",
+  "generated_at": "2027-01-02T12:47:18Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 330,
-  "working": 154,
-  "failed": 176,
+  "total": 3388,
+  "working": 2391,
+  "failed": 997,
   "by_type": {
-    "vmess": 69,
-    "ss": 69,
-    "trojan": 8,
-    "vless": 8
+    "vmess": 1348,
+    "ss": 982,
+    "vless": 45,
+    "trojan": 12,
+    "hy2": 4
   },
   "fastest": [
     {
-      "name": "US-04",
-      "delay_ms": 20,
+      "name": "⚡-80",
+      "delay_ms": 127,
       "type": "ss"
     },
     {
-      "name": "US-14",
-      "delay_ms": 23,
+      "name": "US-ss-293ms",
+      "delay_ms": 168,
       "type": "ss"
     },
     {
-      "name": "US-17",
-      "delay_ms": 26,
+      "name": "🇺🇸-125",
+      "delay_ms": 189,
       "type": "ss"
     },
     {
-      "name": "US-07",
-      "delay_ms": 27,
-      "type": "ss"
-    },
-    {
-      "name": "US-19",
-      "delay_ms": 28,
-      "type": "ss"
-    },
-    {
-      "name": "node-45",
-      "delay_ms": 32,
+      "name": "node-948",
+      "delay_ms": 191,
       "type": "vmess"
     },
     {
-      "name": "node-5",
-      "delay_ms": 32,
-      "type": "vmess"
+      "name": "🇺🇸-103",
+      "delay_ms": 209,
+      "type": "ss"
     },
     {
-      "name": "node-11",
-      "delay_ms": 33,
-      "type": "vmess"
+      "name": "🇺🇸-227",
+      "delay_ms": 209,
+      "type": "ss"
     },
     {
-      "name": "node-24",
-      "delay_ms": 42,
-      "type": "vmess"
+      "name": "🔰 @prrofile_purple (تلگرام)",
+      "delay_ms": 211,
+      "type": "ss"
     },
     {
-      "name": "US-28",
-      "delay_ms": 49,
+      "name": "Channel-5",
+      "delay_ms": 217,
+      "type": "ss"
+    },
+    {
+      "name": "@VPsave-39",
+      "delay_ms": 218,
+      "type": "ss"
+    },
+    {
+      "name": "Tel-@ProxyMtAlpha🥜3",
+      "delay_ms": 218,
       "type": "ss"
     }
   ]
