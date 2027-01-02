@@ -1,67 +1,66 @@
 {
-  "generated_at": "2027-01-01T14:08:36Z",
+  "generated_at": "2027-01-02T03:58:56Z",
   "test_url": "http://www.gstatic.com/generate_204",
   "test_url_ok": true,
   "timeout_ms": 5000,
-  "total": 6811,
-  "working": 3211,
-  "failed": 3600,
+  "total": 330,
+  "working": 154,
+  "failed": 176,
   "by_type": {
-    "ss": 2056,
-    "vless": 31,
-    "vmess": 1084,
-    "hy2": 9,
-    "trojan": 31
+    "vmess": 69,
+    "ss": 69,
+    "trojan": 8,
+    "vless": 8
   },
   "fastest": [
     {
-      "name": "US-25",
-      "delay_ms": 120,
+      "name": "US-04",
+      "delay_ms": 20,
       "type": "ss"
     },
     {
-      "name": "175 | CA | 0.5Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 139,
+      "name": "US-14",
+      "delay_ms": 23,
       "type": "ss"
     },
     {
-      "name": "node-8747",
-      "delay_ms": 144,
+      "name": "US-17",
+      "delay_ms": 26,
+      "type": "ss"
+    },
+    {
+      "name": "US-07",
+      "delay_ms": 27,
+      "type": "ss"
+    },
+    {
+      "name": "US-19",
+      "delay_ms": 28,
+      "type": "ss"
+    },
+    {
+      "name": "node-45",
+      "delay_ms": 32,
       "type": "vmess"
     },
     {
-      "name": "🇺🇸 437 - US - SS/AEAD - 19999",
-      "delay_ms": 145,
-      "type": "ss"
-    },
-    {
-      "name": "node-8623",
-      "delay_ms": 146,
+      "name": "node-5",
+      "delay_ms": 32,
       "type": "vmess"
     },
     {
-      "name": "16 | CA | 132.0Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 148,
-      "type": "ss"
-    },
-    {
-      "name": "node-8601",
-      "delay_ms": 148,
+      "name": "node-11",
+      "delay_ms": 33,
       "type": "vmess"
     },
     {
-      "name": "node-8751",
-      "delay_ms": 148,
+      "name": "node-24",
+      "delay_ms": 42,
       "type": "vmess"
     },
     {
-      "name": "09 | CA | 139.9Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 150,
-      "type": "ss"
-    },
-    {
-      "name": "179 | CA | 0.4Mbps | YT✓ GPT✓ | ss",
-      "delay_ms": 152,
+      "name": "US-28",
+      "delay_ms": 49,
       "type": "ss"
     }
   ]

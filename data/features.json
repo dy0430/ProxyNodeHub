@@ -62,9 +62,9 @@
     "KnownSubPaths": [
       "sub"
     ],
-    "TotalNodes": 5,
-    "LastAnalyzed": "2027-01-01T14:08:24.833572+00:00",
-    "AnalysisCount": 98,
+    "TotalNodes": 11,
+    "LastAnalyzed": "2027-01-02T03:58:47.7921034+00:00",
+    "AnalysisCount": 99,
     "IsReliable": true
   },
   "4q4r/assay": {
@@ -82,9 +82,9 @@
     "KnownSubPaths": [
       "nodes.txt"
     ],
-    "TotalNodes": 4,
-    "LastAnalyzed": "2027-01-01T04:32:39.4306574+00:00",
-    "AnalysisCount": 28,
+    "TotalNodes": 5,
+    "LastAnalyzed": "2027-01-02T03:58:48.1682494+00:00",
+    "AnalysisCount": 29,
     "IsReliable": true
   },
   "Andrejewild/bypass-whitelist-vpn": {
@@ -103,8 +103,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-31T04:13:54.5395305+00:00",
-    "AnalysisCount": 12,
+    "LastAnalyzed": "2027-01-02T03:58:48.4171436+00:00",
+    "AnalysisCount": 13,
     "IsReliable": false
   },
   "free-proxy-nodes/free-nodes": {
@@ -112,8 +112,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-30T04:02:20.6623223+00:00",
-    "AnalysisCount": 8,
+    "LastAnalyzed": "2027-01-02T03:58:48.5190264+00:00",
+    "AnalysisCount": 9,
     "IsReliable": false
   },
   "skka3134/Free-servers": {
@@ -167,8 +167,8 @@
       "Vless.txt"
     ],
     "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-31T13:39:10.4392624+00:00",
-    "AnalysisCount": 54,
+    "LastAnalyzed": "2027-01-02T03:58:48.7593575+00:00",
+    "AnalysisCount": 55,
     "IsReliable": true
   },
   "nodesradar/nodesradar-es": {
@@ -528,8 +528,8 @@
       "sub/all.base64.txt"
     ],
     "TotalNodes": 40,
-    "LastAnalyzed": "2027-01-01T14:08:25.1465537+00:00",
-    "AnalysisCount": 55,
+    "LastAnalyzed": "2027-01-02T03:58:47.8501288+00:00",
+    "AnalysisCount": 56,
     "IsReliable": true
   },
   "haiwanai/free-nodes": {
@@ -567,8 +567,8 @@
     "Category": 0,
     "KnownSubPaths": [],
     "TotalNodes": 0,
-    "LastAnalyzed": "2026-12-26T03:44:46.3127865+00:00",
-    "AnalysisCount": 3,
+    "LastAnalyzed": "2027-01-02T03:58:48.5821431+00:00",
+    "AnalysisCount": 4,
     "IsReliable": false
   },
   "LalatinaHub/Mineral": {
@@ -768,8 +768,8 @@
       "top100_sub.txt"
     ],
     "TotalNodes": 0,
-    "LastAnalyzed": "2027-01-01T04:32:38.6745012+00:00",
-    "AnalysisCount": 10,
+    "LastAnalyzed": "2027-01-02T03:58:47.7921067+00:00",
+    "AnalysisCount": 11,
     "IsReliable": false
   },
   "Elmoshy/aenet-subs": {
@@ -876,9 +876,9 @@
       "data/sub.txt",
       "data/sub.yaml"
     ],
-    "TotalNodes": 20,
-    "LastAnalyzed": "2026-12-31T04:13:53.5592484+00:00",
-    "AnalysisCount": 5,
+    "TotalNodes": 22,
+    "LastAnalyzed": "2027-01-02T03:58:48.3823121+00:00",
+    "AnalysisCount": 6,
     "IsReliable": true
   },
   "lumia-1270/proxy-subscription": {
@@ -913,9 +913,9 @@
       "site/clash-asia.yaml",
       "site/clash-fast.yaml"
     ],
-    "TotalNodes": 269,
-    "LastAnalyzed": "2027-01-01T14:08:26.433977+00:00",
-    "AnalysisCount": 5,
+    "TotalNodes": 262,
+    "LastAnalyzed": "2027-01-02T03:58:47.8415848+00:00",
+    "AnalysisCount": 6,
     "IsReliable": true
   },
   "Twiddllo/v2ray-healthcheck": {
